@@ -1,0 +1,61 @@
+@import "tailwindcss";
+@import "./tokens.css";
+
+/* Brand font — loaded locally, never hotlinked. */
+@font-face {
+  font-family: "Press Start 2P";
+  src: url("/fonts/PressStart2P-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+/*
+ * Tailwind v4 theme: every utility colour maps to a SEMANTIC token
+ * variable, which the token compiler emits from tokens/. Switching
+ * data-theme on <html> re-skins the whole product at runtime.
+ */
+@theme {
+  --font-sans: var(--font-geist-sans, ui-sans-serif, system-ui, sans-serif);
+  --font-brand: "Press Start 2P", ui-monospace, monospace;
+
+  --color-surface: var(--color-surface-default);
+  --color-surface-muted: var(--color-surface-muted);
+  --color-surface-raised: var(--color-surface-raised);
+  --color-ink: var(--color-text-default);
+  --color-ink-muted: var(--color-text-muted);
+  --color-ink-inverse: var(--color-text-inverse);
+  --color-line: var(--color-border-default);
+  --color-line-strong: var(--color-border-strong);
+  --color-brand: var(--color-interactive-default);
+  --color-brand-hover: var(--color-interactive-hover);
+  --color-brand-on: var(--color-interactive-on);
+  --color-success: var(--color-success-default);
+  --color-success-muted: var(--color-success-muted);
+  --color-success-on: var(--color-success-on);
+  --color-success-text: var(--color-success-text);
+  --color-warning: var(--color-warning-default);
+  --color-warning-muted: var(--color-warning-muted);
+  --color-warning-on: var(--color-warning-on);
+  --color-warning-text: var(--color-warning-text);
+  --color-danger: var(--color-danger-default);
+  --color-danger-muted: var(--color-danger-muted);
+  --color-danger-on: var(--color-danger-on);
+  --color-danger-text: var(--color-danger-text);
+  --color-info: var(--color-info-default);
+  --color-info-muted: var(--color-info-muted);
+  --color-info-on: var(--color-info-on);
+  --color-info-text: var(--color-info-text);
+}
+
+@layer base {
+  body {
+    background-color: var(--color-surface-default);
+    color: var(--color-text-default);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-interactive-default);
+    outline-offset: 2px;
+  }
+}

@@ -1,0 +1,170 @@
+# Plan — Prism (Design System as a Product)
+
+Five phases, modelled on the earlier giants (Vantage, Vexia). Each phase
+ends with verification (build + lint + content checks) and a publishable
+commit. Nothing is published to GitHub until Ali approves the name.
+
+## Name — chosen: Prism (Ali, 4 Dec 2026)
+
+Checked live against the GitHub API
+(`GET /repos/ali-berrehali/<name>` → HTTP 404 = no such repo under the
+account). **Prism** (`prism`) was chosen — one source of light (tokens)
+refracted into many platforms (CSS, iOS, Android, web). The other options
+were Tessell and Modula; backups (also verified free): `tessella`,
+`tokenforge`.
+
+## Brand rule (standing, from Ali)
+
+The brand is **text, not an image**. The wordmark is real text in the
+app UI in **Press Start 2P** — colourful, beautiful, clear — loaded
+locally from `public/fonts/` via `@font-face`, never hotlinked. The
+README title is plain text (GitHub strips custom fonts from README
+text). **No banner image anywhere in this project.** The working
+wordmark in Phase 1 was **TOKENS**; Phase 2 swaps it for the chosen name
+**PRISM**.
+
+## Language targets (standing rule)
+
+Each polyglot language must end up at least **+30% bigger than in
+Vantage** (Vantage bytes: Rust 52,640 / Go 36,827 / Python 31,206 /
+C++ 14,966 / SQL 10,659):
+
+- Rust ≥ 68,500 bytes
+- Go ≥ 47,900 bytes
+- Python ≥ 40,600 bytes
+- C++ ≥ 19,500 bytes
+- SQL ≥ 13,900 bytes
+
+Plus the **hardest languages added**: **C** and **Zig** as new languages,
+sizeable real code. The polyglot step is Phase 5; every language must be
+genuinely used, tested, and documented — no dead files.
+
+## Phase 1 — Research, plan, tokens, scaffold (done, this run)
+
+- Research design-system architecture (Style Dictionary pipeline,
+  three-tier tokens, theming, Storybook, component APIs, a11y layers).
+- Phased plan, name options, brand rule, language targets (this file).
+- DTCG token sources: primitives (colour, spacing, type, radius),
+  semantic aliases (light), dark overrides, Sunset brand theme.
+- Original token compiler `scripts/build-tokens.mjs` (parse → merge →
+  resolve references → emit CSS variables, 105 tokens × 3 themes).
+- Next.js 16 + React 19 + TypeScript strict + Tailwind v4 scaffold that
+  builds cleanly; template leftovers removed.
+- Text wordmark in Press Start 2P (colourful, one colour per letter) in
+  the app shell; theme switcher (light/dark/sunset) with no-flash init.
+- First slice: Token Studio (live from token JSON), Component Explorer
+  (Button playground + Badge), Theme Builder, demo product "Pulseboard"
+  built only from system components.
+- Verification: `npm run build` passes, `npm run lint` clean, zero Arabic,
+  zero references to the old username, no banner image, font served.
+
+Done criteria: scaffold builds; Token Studio renders all token groups;
+theme switch re-skins the app; wordmark renders in Press Start 2P.
+
+## Phase 2 — Component library + Storybook + Style Dictionary (done, 4 Dec 2026)
+
+- Full library: Button, Input, Select, Badge, Table, Modal, Toast,
+  Tabs, Progress — each keyboard-accessible, with documented usage and
+  a per-component accessibility contract.
+- Typed data-provider interface for the explorer (components described
+  as data, not hardcoded pages).
+- Storybook with autodocs + `@storybook/addon-a11y`; stories for every
+  component; visual regression baselines (Chromatic or Playwright
+  screenshots).
+- Replace the hand-written token compiler with real **Style Dictionary**
+  (v4, DTCG-native) emitting CSS variables + TypeScript constants +
+  iOS/Android outputs; keep the same token sources.
+- Swap the working wordmark TOKENS for the chosen name (PRISM — done).
+- Tests: Vitest + Testing Library, ≥ 80% on component/token layers;
+  axe baseline per component.
+
+Done criteria: 9 components with stories; Storybook builds; token
+pipeline emits 3+ platforms; wordmark shows the chosen name.
+
+**Done 4 Dec 2026 — verified figures:** 10 components (Button, Badge,
+Card + Input, Select, Table, Modal, Toast, Tabs, Progress), all with
+stories (Storybook 11, autodocs + addon-a11y, `npm run build-storybook`
+passes) and docs in `docs/COMPONENTS.md`. Typed data provider
+(`src/lib/data-provider.ts` + `src/lib/component-data.ts`); the
+Component Explorer renders from it. Style Dictionary 4.4.0
+(`scripts/build-tokens-sd.mjs`) emits 5 platform outputs from the same
+DTCG sources: CSS variables (3 themes), TypeScript constants, JS ES6,
+JSON, iOS Swift (`PrismTokens.swift`), Android XML (colors + dimens);
+`npm run tokens` merges the 3 theme CSS files into
+`src/app/tokens.css` (109 tokens × 3 themes = 327 variables); the
+hand-written compiler stays as `npm run tokens:legacy` and agrees on
+the count. Vitest: **43/43 tests pass, coverage 97.29% statements /
+91.66% branches / 98.18% functions / 98.8% lines** on component/data
+layers. Axe baseline: 0 violations per component (jsdom; contrast
+rule covered by computed token tests) — recorded in `docs/A11Y.md`.
+Playwright visual baselines: **6/6 pass** (5 pages + dark home).
+`npm run build` passes, `npm run lint` 0, smoke test: all 5 pages
+HTTP 200, font served (200 font/ttf), wordmark PRISM. Two real Phase 1
+defects found and fixed by the baseline: dark primary button 1.85:1
+(now 9.67:1 via dark `interactive.on` override) and Badge/Toast tone
+text 2.04–3.91:1 (now fixed with new AA-safe `*.text` tokens).
+Known gap documented in `docs/A11Y.md`: success/warning/info `on` on
+`default` fills are 3.19–4.10:1 and unused by any component.
+
+## Phase 3 — Accessibility checker + governance
+
+- Per-component accessibility checker page: contrast ratios computed
+  from token values, keyboard-trap tests, focus-order visualisation,
+  axe scan of every component with a live report.
+- ESLint rule banning hardcoded hex/px values in component files.
+- Contribution workflow: token proposal → review → versioned release
+  (changelog per component, semantic versioning).
+- Figma-to-code mapping document (component name + props for every
+  design element).
+- Tests: axe checks in CI (a component cannot merge with violations);
+  contrast tests for every semantic pair in every theme.
+
+Done criteria: a11y checker page live with real computed scores; CI
+fails on axe violations; WCAG 2.2 AA verified per component.
+
+## Phase 4 — Adoption analytics + theme marketplace
+
+- Adoption analytics: token adoption %, component usage counts, theme
+  coverage, before/after build-time measurements (the case study's
+  numbers).
+- Theme marketplace: community themes as JSON files — upload, preview,
+  and apply a theme without code changes.
+- Demo product grows: a second demo (settings page) consuming the
+  system, proving multi-product reuse.
+- Settings: workspace, token export (CSS / JSON / Tailwind config),
+  theme management.
+
+Done criteria: analytics dashboard with real usage data; at least one
+community theme installable from JSON; two demo products on the system.
+
+## Phase 5 — Polyglot, polish, case study, publish
+
+- Polyglot step: real tested code in Rust, Go, C++, Python, SQL (each
+  ≥ +30% over Vantage, see targets above) plus **C** and **Zig** —
+  e.g. Rust token validator, Go token API server, C++ contrast-ratio
+  library, Python token linter/seed generator, SQL schema for theme
+  analytics, C token parser, Zig CLI. Each sizeable, tested, documented,
+  genuinely used.
+- Playwright E2E (theme switching, token studio, component playground);
+  Lighthouse ≥ 90 on all pages; real-browser WCAG 2.2 AA audit,
+  0 violations.
+- Case study (`docs/CASE_STUDY.md`): end-to-end story with measured
+  outcomes (token adoption, a11y scores, build-time improvements).
+- Long, elegant, emoji-rich README description; CI workflow
+  (lint + build + budget + unit tests); publish to GitHub under the
+  chosen name; verify live via `git ls-remote`.
+
+Done criteria: all tests green; Lighthouse ≥ 90; 0 WCAG violations;
+case study published; repo live and verified.
+
+## Verification rules (every phase)
+
+- `npm run build` (tsc + Next build) must pass.
+- `npm run lint` must be clean.
+- Content checks: zero Arabic characters, zero references to the old
+  username, no banner image, no copied code, no third-party copyright
+  lines, no GPL code.
+- The wordmark must render in Press Start 2P as real text.
+- Publish only with a fresh classic PAT (repo scope; repo+workflow if
+  a CI workflow file is included), used once, never stored; verify live
+  with `git ls-remote origin HEAD`.

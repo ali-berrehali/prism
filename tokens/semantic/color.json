@@ -1,0 +1,129 @@
+{
+  "$description": "Semantic color tokens (light theme) \u2014 intent-based aliases over primitives. Components reference these only. Values may reference primitive tokens with {path} syntax.",
+  "color": {
+    "border": {
+      "default": {
+        "$type": "color",
+        "$value": "{color.neutral.200}"
+      },
+      "strong": {
+        "$type": "color",
+        "$value": "{color.neutral.300}"
+      }
+    },
+    "danger": {
+      "default": {
+        "$type": "color",
+        "$value": "{color.rose.500}"
+      },
+      "muted": {
+        "$type": "color",
+        "$value": "{color.rose.100}"
+      },
+      "on": {
+        "$type": "color",
+        "$value": "{color.neutral.0}"
+      },
+      "text": {
+        "$type": "color",
+        "$value": "{color.rose.700}"
+      }
+    },
+    "info": {
+      "default": {
+        "$type": "color",
+        "$value": "{color.sky.500}"
+      },
+      "muted": {
+        "$type": "color",
+        "$value": "{color.sky.100}"
+      },
+      "on": {
+        "$type": "color",
+        "$value": "{color.neutral.0}"
+      },
+      "text": {
+        "$type": "color",
+        "$value": "{color.sky.700}"
+      }
+    },
+    "interactive": {
+      "default": {
+        "$type": "color",
+        "$value": "{color.violet.500}"
+      },
+      "hover": {
+        "$type": "color",
+        "$value": "{color.violet.700}"
+      },
+      "on": {
+        "$type": "color",
+        "$value": "{color.neutral.0}"
+      }
+    },
+    "success": {
+      "default": {
+        "$type": "color",
+        "$value": "{color.emerald.500}"
+      },
+      "muted": {
+        "$type": "color",
+        "$value": "{color.emerald.100}"
+      },
+      "on": {
+        "$type": "color",
+        "$value": "{color.neutral.0}"
+      },
+      "text": {
+        "$type": "color",
+        "$value": "{color.emerald.700}"
+      }
+    },
+    "surface": {
+      "default": {
+        "$type": "color",
+        "$value": "{color.neutral.0}"
+      },
+      "muted": {
+        "$type": "color",
+        "$value": "{color.neutral.50}"
+      },
+      "raised": {
+        "$type": "color",
+        "$value": "{color.neutral.100}"
+      }
+    },
+    "text": {
+      "default": {
+        "$type": "color",
+        "$value": "{color.neutral.900}"
+      },
+      "inverse": {
+        "$type": "color",
+        "$value": "{color.neutral.0}"
+      },
+      "muted": {
+        "$type": "color",
+        "$value": "{color.neutral.500}"
+      }
+    },
+    "warning": {
+      "default": {
+        "$type": "color",
+        "$value": "{color.amber.500}"
+      },
+      "muted": {
+        "$type": "color",
+        "$value": "{color.amber.100}"
+      },
+      "on": {
+        "$type": "color",
+        "$value": "{color.neutral.0}"
+      },
+      "text": {
+        "$type": "color",
+        "$value": "{color.amber.700}"
+      }
+    }
+  }
+}

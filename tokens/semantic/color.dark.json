@@ -1,0 +1,97 @@
+{
+  "$description": "Semantic color token overrides for the dark theme. Same token paths as semantic/color.json; only values that change are listed here.",
+  "color": {
+    "border": {
+      "default": {
+        "$type": "color",
+        "$value": "{color.neutral.700}"
+      },
+      "strong": {
+        "$type": "color",
+        "$value": "{color.neutral.600}"
+      }
+    },
+    "danger": {
+      "muted": {
+        "$type": "color",
+        "$value": "{color.rose.900}"
+      },
+      "text": {
+        "$type": "color",
+        "$value": "{color.rose.300}"
+      }
+    },
+    "info": {
+      "muted": {
+        "$type": "color",
+        "$value": "{color.sky.900}"
+      },
+      "text": {
+        "$type": "color",
+        "$value": "{color.sky.300}"
+      }
+    },
+    "interactive": {
+      "default": {
+        "$type": "color",
+        "$value": "{color.violet.300}"
+      },
+      "hover": {
+        "$type": "color",
+        "$value": "{color.violet.100}"
+      },
+      "on": {
+        "$type": "color",
+        "$value": "{color.neutral.900}"
+      }
+    },
+    "success": {
+      "muted": {
+        "$type": "color",
+        "$value": "{color.emerald.900}"
+      },
+      "text": {
+        "$type": "color",
+        "$value": "{color.emerald.300}"
+      }
+    },
+    "surface": {
+      "default": {
+        "$type": "color",
+        "$value": "{color.neutral.900}"
+      },
+      "muted": {
+        "$type": "color",
+        "$value": "{color.neutral.800}"
+      },
+      "raised": {
+        "$type": "color",
+        "$value": "{color.neutral.700}"
+      }
+    },
+    "text": {
+      "default": {
+        "$type": "color",
+        "$value": "{color.neutral.50}"
+      },
+      "inverse": {
+        "$type": "color",
+        "$value": "{color.neutral.900}"
+      },
+      "muted": {
+        "$type": "color",
+        "$value": "{color.neutral.400}"
+      }
+    },
+    "warning": {
+      "muted": {
+        "$type": "color",
+        "$value": "{color.amber.900}"
+      },
+      "text": {
+        "$type": "color",
+        "$value": "{color.amber.300}"
+      }
+    }
+  }
+}
