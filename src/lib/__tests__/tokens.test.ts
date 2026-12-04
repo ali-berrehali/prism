@@ -8,6 +8,11 @@ import { describe, expect, it } from "vitest";
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import { TOKEN_TOTAL } from "../tokens";
+import { contrastRatio } from "../contrast";
+
+// Re-exported so existing imports of the helper keep working; the
+// formula itself lives in src/lib/contrast.ts (single source of truth).
+export { contrastRatio } from "../contrast";
 
 const CSS_PATH = join(process.cwd(), "src/app/tokens.css");
 
@@ -25,21 +30,6 @@ function parseThemes(css: string): Record<string, ThemeVars> {
     themes[theme] = vars;
   }
   return themes;
-}
-
-function luminance(hex: string): number {
-  const c = hex.replace("#", "");
-  const channel = (i: number) => {
-    const v = parseInt(c.slice(i, i + 2), 16) / 255;
-    return v <= 0.03928 ? v / 12.92 : Math.pow((v + 0.055) / 1.055, 2.4);
-  };
-  return 0.2126 * channel(0) + 0.7152 * channel(2) + 0.0722 * channel(4);
-}
-
-export function contrastRatio(fg: string, bg: string): number {
-  const l1 = luminance(fg);
-  const l2 = luminance(bg);
-  return (Math.max(l1, l2) + 0.05) / (Math.min(l1, l2) + 0.05);
 }
 
 const css = readFileSync(CSS_PATH, "utf8");

@@ -82,4 +82,18 @@ describe("component provider", () => {
   it("seed and provider agree on the catalogue size", () => {
     expect(COMPONENT_SEED).toHaveLength(10);
   });
+
+  it("creates a component through the provider's id mapper", async () => {
+    const p = createComponentProvider();
+    const created = await p.create({
+      name: "Spinner",
+      category: "Feedback",
+      description: "Indeterminate loading indicator.",
+      props: [],
+      example: "<Spinner />",
+      a11y: ["Use role=status."],
+    });
+    expect(created.id).toBe("custom-11");
+    expect((await p.getOne("custom-11"))?.name).toBe("Spinner");
+  });
 });

@@ -122,6 +122,44 @@ Known gap documented in `docs/A11Y.md`: success/warning/info `on` on
 Done criteria: a11y checker page live with real computed scores; CI
 fails on axe violations; WCAG 2.2 AA verified per component.
 
+**Done 4 Dec 2026 — verified figures:** checker page live at
+`/accessibility` (linked from the sidebar): contrast table computed
+from the resolved token values — **34 pairs × 3 themes = 102 checks,
+102 pass AA** — plus a live in-browser axe report (**0 violations
+across all 10 components**), focus-order visualisation derived from
+the live DOM, and interactive Modal-trap / Tabs keyboard demos.
+Real-browser Playwright audit (`tests/axe-a11y.spec.ts`): **0
+violations on all 6 pages** (contrast rule enabled); it caught and
+fixed 3 defects jsdom could not see (wordmark link label/content
+mismatch, Toast live region without a role, unfocusable scrollable
+code examples). Keyboard spec (`tests/keyboard-a11y.spec.ts`): **2/2
+pass** (Modal trap cycle/reverse/Escape/focus-return, Tabs
+arrows/Home/End + roving tabindex). CI (`.github/workflows/ci.yml`,
+Node 24): tokens, lint, unit tests with coverage, build,
+build-storybook, Playwright Chromium install, axe + keyboard specs —
+fails on any axe violation. Local ESLint rule
+`prism/no-hardcoded-values` (no new dependencies) bans hex/px in
+component/page files (stories exempt); it found and fixed 3
+pre-existing violations (Wordmark colours, theme swatches,
+`text-[13px]`); `npm run lint` 0. Contrast coverage:
+`src/lib/__tests__/contrast.test.ts` asserts all 34 pairs ≥ 4.5:1 in
+all themes from the built CSS and cross-checks resolved sources
+against built output. **The 3 known gaps are closed by token fixes,
+no registry needed:** success/warning/info `on` are now neutral-1000
+(5.35 / 6.33 / 4.93:1 in every theme); the same pass also fixed
+`text-muted` on `surface-raised` (was 4.34 / 4.04:1, now 6.92 /
+6.97:1 — the neutral Badge pair) and Sunset tone text on warm
+surfaces (was 3.71–4.38:1, now 6.70–7.92:1). Governance docs:
+`docs/CONTRIBUTING.md` (token proposal → review → versioned release,
+changelog per component, semver) and `docs/FIGMA_MAPPING.md`
+(component + props for every design element) plus `CHANGELOG.md`.
+Vitest: **49/49 tests pass, coverage 98.28% statements / 92.13%
+branches / 100% functions / 99.05% lines** (lib 100% statements).
+Playwright: **14/14 pass** (6 visual baselines, updated deliberately
+for the new nav item and darker muted text; 6 axe; 2 keyboard).
+`npm run build` passes, `npm run build-storybook` passes, smoke test:
+all 6 pages HTTP 200, font served (200 font/ttf).
+
 ## Phase 4 — Adoption analytics + theme marketplace
 
 - Adoption analytics: token adoption %, component usage counts, theme

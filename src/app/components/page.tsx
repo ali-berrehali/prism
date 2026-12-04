@@ -41,7 +41,12 @@ export default async function ComponentsPage() {
 
           <Card>
             <h3 className="font-semibold">Props</h3>
-            <div className="mt-3 overflow-x-auto">
+            <div
+              className="mt-3 overflow-x-auto"
+              tabIndex={0}
+              role="region"
+              aria-label={`${component.name} props table`}
+            >
               <table className="w-full border-collapse text-left text-sm">
                 <caption className="sr-only">{component.name} props</caption>
                 <thead>
@@ -55,9 +60,9 @@ export default async function ComponentsPage() {
                 <tbody>
                   {component.props.map((prop) => (
                     <tr key={prop.name} className="border-b border-line align-top last:border-b-0">
-                      <td className="py-2 pr-4 font-mono text-[13px]">{prop.name}</td>
-                      <td className="py-2 pr-4 font-mono text-[13px] text-ink-muted">{prop.type}</td>
-                      <td className="py-2 pr-4 font-mono text-[13px] text-ink-muted">{prop.defaultValue}</td>
+                      <td className="py-2 pr-4 font-mono text-sm">{prop.name}</td>
+                      <td className="py-2 pr-4 font-mono text-sm text-ink-muted">{prop.type}</td>
+                      <td className="py-2 pr-4 font-mono text-sm text-ink-muted">{prop.defaultValue}</td>
                       <td className="py-2 text-ink-muted">{prop.description}</td>
                     </tr>
                   ))}
@@ -65,7 +70,12 @@ export default async function ComponentsPage() {
               </table>
             </div>
             <h3 className="mt-5 font-semibold">Usage</h3>
-            <pre className="mt-2 overflow-x-auto rounded-md bg-surface-raised p-4 font-mono text-sm">
+            <pre
+              className="mt-2 overflow-x-auto rounded-md bg-surface-raised p-4 font-mono text-sm"
+              tabIndex={0}
+              role="region"
+              aria-label={`${component.name} usage example`}
+            >
               {component.example}
             </pre>
             <h3 className="mt-5 font-semibold">Accessibility contract</h3>

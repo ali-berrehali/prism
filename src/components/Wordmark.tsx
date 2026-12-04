@@ -6,14 +6,19 @@
  * A single aria-label keeps screen readers announcing one word.
  */
 
+/**
+ * Wordmark letter colours — token references (primitive palette
+ * variables emitted by the token pipeline), never hardcoded hex.
+ * The values resolve per theme from tokens.css.
+ */
 const LETTER_COLORS = [
-  "#7c3aed", // violet
-  "#0284c7", // sky
-  "#059669", // emerald
-  "#d97706", // amber
-  "#e11d48", // rose
-  "#0891b2", // cyan
-  "#65a30d", // lime
+  "var(--color-violet-500)", // violet
+  "var(--color-sky-500)", // sky
+  "var(--color-emerald-500)", // emerald
+  "var(--color-amber-500)", // amber
+  "var(--color-rose-500)", // rose
+  "var(--color-cyan-500)", // cyan
+  "var(--color-lime-500)", // lime
 ] as const;
 
 export function Wordmark({

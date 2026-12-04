@@ -21,6 +21,11 @@ that run as a real product — not a static style guide.
 - **Demo product** — "Pulseboard", a small analytics dashboard built only
   from system components, proving a second product can ship on the system
   with zero custom styles.
+- **Accessibility checker** — `/accessibility`: contrast ratios computed
+  from the resolved token values (34 pairs × 3 themes), a live axe
+  report per component run in the browser, focus order read from the
+  live DOM, and keyboard-trap / Tabs demos. CI fails on any axe
+  violation.
 
 ## How it works
 
@@ -73,11 +78,20 @@ npm run visual         # Playwright visual-regression baselines (needs npm run b
 ## Accessibility
 
 WCAG 2.2 AA target. Baseline in [`docs/A11Y.md`](docs/A11Y.md):
-axe 0 violations per component (jsdom), every rendered colour pair
-≥ 4.5:1 in all three themes (computed from the built CSS, enforced by
-test). Phase 2 fixed two real Phase 1 defects the baseline caught: the
-dark primary button (white on violet-300, 1.85:1) and Badge/Toast tone
-text (2.04–3.91:1).
+axe 0 violations per component (jsdom) and 0 violations on all 6 pages
+in the real-browser Playwright audit, every covered colour pair
+(34 pairs × 3 themes = 102 checks) ≥ 4.5:1 in all three themes
+(computed from the real token values, enforced by test). Live checker
+at `/accessibility`: computed contrast table, per-component axe report
+run in the browser, focus-order visualisation, keyboard demos. Phase 2
+fixed two real Phase 1 defects the baseline caught: the dark primary
+button (white on violet-300, 1.85:1) and Badge/Toast tone text
+(2.04–3.91:1). Phase 3 fixed the three known `on`-token gaps by
+changing them to neutral-1000 (was 3.19–4.10:1, now 4.93–6.33:1) and
+three more sub-AA pairs the full coverage found. Governance in
+[`docs/CONTRIBUTING.md`](docs/CONTRIBUTING.md) and
+[`docs/FIGMA_MAPPING.md`](docs/FIGMA_MAPPING.md); changelog in
+[`CHANGELOG.md`](CHANGELOG.md).
 
 ## Phased plan
 

@@ -80,7 +80,7 @@
       },
       "muted": {
         "$type": "color",
-        "$value": "{color.neutral.400}"
+        "$value": "{color.neutral.300}"
       }
     },
     "warning": {

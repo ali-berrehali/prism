@@ -40,7 +40,7 @@
       },
       "on": {
         "$type": "color",
-        "$value": "{color.neutral.0}"
+        "$value": "{color.neutral.1000}"
       },
       "text": {
         "$type": "color",
@@ -72,7 +72,7 @@
       },
       "on": {
         "$type": "color",
-        "$value": "{color.neutral.0}"
+        "$value": "{color.neutral.1000}"
       },
       "text": {
         "$type": "color",
@@ -104,7 +104,7 @@
       },
       "muted": {
         "$type": "color",
-        "$value": "{color.neutral.500}"
+        "$value": "{color.neutral.600}"
       }
     },
     "warning": {
@@ -118,7 +118,7 @@
       },
       "on": {
         "$type": "color",
-        "$value": "{color.neutral.0}"
+        "$value": "{color.neutral.1000}"
       },
       "text": {
         "$type": "color",

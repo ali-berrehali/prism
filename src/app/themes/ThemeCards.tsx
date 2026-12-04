@@ -9,25 +9,36 @@ import { Card } from "@/components/ui/Card";
  * re-skins because all of them read semantic token variables.
  */
 
+/**
+ * Theme swatches — token variable references, not hardcoded hex. Each
+ * card's swatch row carries its own data-theme attribute, so the same
+ * four semantic variables resolve to that theme's real values (the
+ * light values come from :root). The swatch list is data: the row
+ * shows surface, muted surface, interactive, and text tokens.
+ */
+const SWATCH_TOKENS = [
+  "var(--color-surface-default)",
+  "var(--color-surface-muted)",
+  "var(--color-interactive-default)",
+  "var(--color-text-default)",
+] as const;
+
 const THEMES = [
   {
     id: "light",
     name: "Light",
     description: "Default theme. White surfaces, violet interactive colour.",
-    swatches: ["#ffffff", "#f1f5f9", "#7c3aed", "#0f172a"],
   },
   {
     id: "dark",
     name: "Dark",
     description: "Dark surfaces, lifted violet for contrast on dark.",
-    swatches: ["#0f172a", "#1e293b", "#c4b5fd", "#f8fafc"],
   },
   {
     id: "sunset",
     name: "Sunset",
     description:
       "Custom brand theme. Warm surfaces, rose interactive colour — zero component changes.",
-    swatches: ["#fff7ed", "#ffedd5", "#e11d48", "#431407"],
   },
 ] as const;
 
@@ -48,8 +59,8 @@ export function ThemeCards() {
       {THEMES.map((theme) => (
         <Card key={theme.id}>
           <div className="flex flex-col gap-3">
-            <div className="flex gap-1" aria-hidden="true">
-              {theme.swatches.map((color) => (
+            <div className="flex gap-1" aria-hidden="true" data-theme={theme.id}>
+              {SWATCH_TOKENS.map((color) => (
                 <span
                   key={color}
                   className="h-8 flex-1 rounded border border-line"

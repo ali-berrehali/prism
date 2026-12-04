@@ -1,0 +1,51 @@
+# Prism CI — lint, unit tests with coverage, production build,
+# Storybook build, and real-browser accessibility checks (axe audit
+# of every page + keyboard trap/tab navigation). Any axe violation
+# fails the run: a component cannot merge with violations.
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  ci:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out
+        uses: actions/checkout@v4
+
+      - name: Set up Node 24
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Build tokens (Style Dictionary)
+        run: npm run tokens
+
+      - name: Lint (incl. prism/no-hardcoded-values)
+        run: npm run lint
+
+      - name: Unit tests with coverage
+        run: npm run test:coverage
+
+      - name: Production build
+        run: npm run build
+
+      - name: Storybook build
+        run: npm run build-storybook
+
+      - name: Install Playwright Chromium
+        run: npx playwright install --with-deps chromium
+
+      - name: Real-browser axe audit (fails on any violation)
+        run: npx playwright test tests/axe-a11y.spec.ts
+
+      - name: Real-browser keyboard checks (Modal trap, Tabs keys)
+        run: npx playwright test tests/keyboard-a11y.spec.ts

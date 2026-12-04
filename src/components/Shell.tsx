@@ -10,6 +10,7 @@ const NAV = [
   { href: "/tokens", label: "Tokens" },
   { href: "/components", label: "Components" },
   { href: "/themes", label: "Themes" },
+  { href: "/accessibility", label: "Accessibility" },
   { href: "/demo", label: "Demo product" },
 ] as const;
 
@@ -30,7 +31,7 @@ export function Shell({ children }: { children: React.ReactNode }) {
         Skip to content
       </a>
       <aside className="flex w-64 shrink-0 flex-col gap-8 border-r border-line bg-surface-muted px-5 py-6">
-        <Link href="/" aria-label="Design System home">
+        <Link href="/" aria-label="PRISM — Design System home">
           <Wordmark name="PRISM" className="text-lg tracking-tight" />
         </Link>
         <nav aria-label="Primary">
