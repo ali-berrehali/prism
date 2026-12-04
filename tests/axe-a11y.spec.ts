@@ -30,7 +30,7 @@ async function runAxe(page: Page) {
   });
 }
 
-const PAGES = ["/", "/tokens", "/components", "/themes", "/demo", "/accessibility"] as const;
+const PAGES = ["/", "/tokens", "/components", "/themes", "/demo", "/accessibility", "/analytics", "/marketplace", "/checkout", "/settings"] as const;
 
 for (const path of PAGES) {
   test(`axe: ${path} has 0 violations`, async ({ page }) => {

@@ -1,3 +1,5 @@
+"use client";
+
 import type { ReactNode } from "react";
 import { useState } from "react";
 
@@ -21,7 +23,12 @@ export type TableProps<T> = {
   rows: T[];
   /** Key of the column that identifies the row (rendered as a row header). */
   rowKey?: string;
-  getRowId: (row: T) => string;
+  /**
+   * Stable key for each row. Optional: defaults to the rowKey column
+   * value, so server components can use Table without passing a
+   * function prop (functions cannot cross the server/client boundary).
+   */
+  getRowId?: (row: T) => string;
 };
 
 type SortState = { key: string; direction: "ascending" | "descending" } | null;
@@ -39,6 +46,8 @@ export function Table<T extends Record<string, unknown>>({
   getRowId,
 }: TableProps<T>) {
   const [sort, setSort] = useState<SortState>(null);
+  const idKey = rowKey ?? columns[0]?.key ?? "";
+  const getId = getRowId ?? ((row: T) => String(row[idKey] ?? ""));
 
   const sorted = sort
     ? [...rows].sort((a, b) => {
@@ -102,7 +111,7 @@ export function Table<T extends Record<string, unknown>>({
         <tbody>
           {sorted.map((row) => (
             <tr
-              key={getRowId(row)}
+              key={getId(row)}
               className="border-b border-line last:border-b-0 hover:bg-surface-muted"
             >
               {columns.map((column) => {

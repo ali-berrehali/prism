@@ -4,8 +4,38 @@ One section per release; within it, one entry per component or token
 group touched. A component with no entry did not change. See
 `docs/CONTRIBUTING.md` for the versioning rules.
 
-## 0.3.0 — 4 Dec 2026 (Phase 3: accessibility checker + governance)
+## 0.3.0 — 4 Dec 2026 (Phase 3: accessibility checker + governance; Phase 4: adoption analytics + theme marketplace)
 
+- Adoption analytics (`/analytics`): token adoption %, component usage
+  counts, and theme coverage, all computed from the real token data
+  and source tree (pure functions in `src/lib/analytics.ts`, loaded
+  by `src/lib/analytics-data.ts`); CSV export at
+  `/api/analytics.csv` with exactly the rows the page summarises.
+  Demo metrics on `/demo` now use the same computed values — the
+  hardcoded "87%" is gone.
+- Theme marketplace (`/marketplace`): community themes as JSON files
+  (Ocean and Forest ship built in, 14 semantic overrides each);
+  pure validator (`src/lib/theme-validator.ts`) rejects unknown keys,
+  bad colours, and bad references with the bad key named; preview
+  applies a theme without persisting, Apply persists it to
+  localStorage and the no-flash init script restores it before first
+  paint; upload accepts pasted or file-uploaded theme JSON.
+- Second demo product (`/checkout`): Prism Shop checkout — cart
+  table, shipping form, payment tabs, confirm modal, toast on order,
+  step progress — built only from system components.
+- Export settings (`/settings`): real downloads of the Style
+  Dictionary pipeline outputs (CSS variables for all themes,
+  TypeScript, JS, JSON, iOS Swift, Android colours + dimens) plus
+  download of any built-in theme JSON and of the installed
+  marketplace theme.
+- Shell: footer now reads "Prism 0.3.0 — 10 components, 109 tokens,
+  5 themes" (was 0.2.0 / 3 themes while package.json said 0.1.0).
+- Table: added the missing `"use client"` directive (it uses
+  useState) and made `getRowId` optional, defaulting to the rowKey
+  value, so server components can render tables without passing a
+  function prop.
+- Tests: 75/75 Vitest tests; Playwright axe audit extended to the 4
+  new pages (0 violations); visual baselines extended to 9 pages.
 - Accessibility checker (`/accessibility`): contrast table computed
   from resolved token values (34 pairs × 3 themes), live per-component
   axe report run in the browser, focus-order visualisation from the

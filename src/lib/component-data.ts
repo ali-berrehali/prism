@@ -128,7 +128,7 @@ export const COMPONENT_SEED: ComponentEntry[] = [
       { name: "columns", type: "TableColumn<T>[]", defaultValue: "—", description: "{ key, header, sortable?, render? } per column." },
       { name: "rows", type: "T[]", defaultValue: "—", description: "Row data objects." },
       { name: "rowKey", type: "string", defaultValue: "—", description: "Column rendered as the <th scope=row> row header." },
-      { name: "getRowId", type: "(row: T) => string", defaultValue: "—", description: "Stable key for each row." },
+      { name: "getRowId", type: "(row: T) => string", defaultValue: "rowKey value", description: "Stable key for each row. Optional — defaults to the rowKey column value." },
     ],
     example: `<Table caption="Release history" columns={columns} rows={rows} rowKey="version" getRowId={(r) => r.version} />`,
     a11y: [

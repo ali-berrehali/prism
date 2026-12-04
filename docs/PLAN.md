@@ -175,6 +175,43 @@ all 6 pages HTTP 200, font served (200 font/ttf).
 Done criteria: analytics dashboard with real usage data; at least one
 community theme installable from JSON; two demo products on the system.
 
+**Done 4 Dec 2026 — verified figures:** analytics live at
+`/analytics`, computed from the real token data and source tree
+(`src/lib/analytics.ts` + `src/lib/analytics-data.ts`): **token
+adoption 85% (23 of 27 semantic tokens used; unused: success.on,
+warning.on, info.on, text.inverse — the @theme mapping block is
+excluded from the scan, since it lists every token by construction)**;
+**component usage 182 total** (Button 51, Card 45, Badge 22, Toast
+15, Input 13, Progress 9, Table 8, Select 7, Modal 6, Tabs 6 —
+10/10 components in use); **theme coverage: dark 70% (19/27),
+Ocean 52% (14/27), Forest 52% (14/27), Sunset 41% (11/27), light
+0% — average 43%**. CSV export at `/api/analytics.csv` carries
+exactly the summarised rows (27 token + 10 component rows). The demo
+metrics on `/demo` use the same computed values — the hardcoded
+"87%" is gone. Marketplace live at `/marketplace`: **Ocean and
+Forest ship built in** (14 semantic overrides each, JSON in the
+sunset shape); pure validator (`src/lib/theme-validator.ts`)
+rejects unknown keys, bad colours, and bad references naming the bad
+key; preview applies without persisting, Apply persists to
+localStorage and the no-flash init script restores it before first
+paint; upload accepts pasted or file-uploaded JSON. Second demo
+product **Prism Shop checkout** at `/checkout` (cart table, shipping
+form, payment tabs, confirm modal, toast on order, step progress —
+system components only). Export settings at `/settings`: real
+downloads of the Style Dictionary outputs (CSS all themes,
+TypeScript, JS, JSON, iOS Swift, Android colours + dimens) plus
+built-in theme JSON and the installed marketplace theme. Shell
+footer fixed to **Prism 0.3.0 — 10 components, 109 tokens, 5
+themes**; package.json set to 0.3.0. Two real defects found and
+fixed by this phase: Table lacked `"use client"` (it uses useState)
+and required a function prop `getRowId` (now optional, defaults to
+the rowKey value). Vitest: **76/76 tests pass, coverage 97.39%
+statements** on component/data layers. Playwright axe audit
+extended to all 10 pages (**0 violations**); visual baselines
+extended to 9 pages. `npm run build` passes, `npm run lint` 0,
+`npm run build-storybook` passes, smoke test: all 10 pages HTTP
+200, font served (200 font/ttf), all 7 export downloads 200.
+
 ## Phase 5 — Polyglot, polish, case study, publish
 
 - Polyglot step: real tested code in Rust, Go, C++, Python, SQL (each

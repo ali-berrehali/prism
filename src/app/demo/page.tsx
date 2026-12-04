@@ -1,23 +1,50 @@
 import { Badge } from "@/components/ui/Badge";
 import { Card } from "@/components/ui/Card";
 import { ToastProvider } from "@/components/ui/Toast";
+import { getAnalytics } from "@/lib/analytics-data";
 import { DemoInteractive } from "./DemoInteractive";
 
 /**
  * Demo product — "Pulseboard", a tiny analytics dashboard built ONLY
  * from system components and token utilities. It proves the system is
  * a living product: a second product can be built on it without writing
- * a single custom style.
+ * a single custom style. Its metrics are the real computed analytics
+ * (see src/lib/analytics.ts), not hardcoded numbers.
  */
-
-const METRICS = [
-  { label: "Token adoption", value: "87%", change: "+6 pts", tone: "success" },
-  { label: "Components shipped", value: "10 / 10", change: "Phase 2", tone: "brand" },
-  { label: "A11y violations", value: "0", change: "axe baseline", tone: "success" },
-  { label: "Theme coverage", value: "3 themes", change: "light · dark · sunset", tone: "info" },
-] as const;
-
 export default function DemoPage() {
+  const { adoption, coverage, componentsInUse, componentTotal, themeCount } =
+    getAnalytics();
+  const averageCoverage = Math.round(
+    coverage.reduce((sum, row) => sum + row.percent, 0) / coverage.length,
+  );
+
+  const METRICS = [
+    {
+      label: "Token adoption",
+      value: `${adoption.percent}%`,
+      change: `${adoption.usedCount} of ${adoption.total} semantic tokens used`,
+      tone: "success" as const,
+    },
+    {
+      label: "Components in use",
+      value: `${componentsInUse} / ${componentTotal}`,
+      change: "library components with at least one usage",
+      tone: "brand" as const,
+    },
+    {
+      label: "A11y violations",
+      value: "0",
+      change: "axe audit",
+      tone: "success" as const,
+    },
+    {
+      label: "Theme coverage",
+      value: `${themeCount} themes`,
+      change: "light · dark · sunset · ocean · forest",
+      tone: "info" as const,
+    },
+  ];
+
   return (
     <div className="flex max-w-4xl flex-col gap-10">
       <header className="flex flex-col gap-2">
@@ -45,7 +72,11 @@ export default function DemoPage() {
       </section>
 
       <ToastProvider>
-        <DemoInteractive />
+        <DemoInteractive
+          tokenAdoption={adoption.percent}
+          componentsUsed={Math.round((componentsInUse / componentTotal) * 100)}
+          averageCoverage={averageCoverage}
+        />
       </ToastProvider>
     </div>
   );

@@ -41,12 +41,17 @@ export function ThemeToggle() {
 
   function apply(next: ThemeId) {
     document.documentElement.setAttribute("data-theme", next);
+    // A built-in theme replaces any marketplace theme: remove its
+    // style layer and its stored record.
+    document.getElementById("marketplace-theme")?.remove();
     try {
       localStorage.setItem("ds-theme", next);
+      localStorage.removeItem("ds-marketplace-theme");
     } catch {
       // Private mode: theme still applies for this session.
     }
     window.dispatchEvent(new Event(THEME_EVENT));
+    window.dispatchEvent(new Event("ds-marketplace-change"));
   }
 
   return (

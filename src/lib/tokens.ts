@@ -9,6 +9,8 @@ import primitivesDimension from "../../tokens/primitives/dimension.json";
 import semanticColor from "../../tokens/semantic/color.json";
 import semanticDark from "../../tokens/semantic/color.dark.json";
 import sunsetTheme from "../../tokens/themes/sunset.json";
+import oceanTheme from "../../tokens/themes/ocean.json";
+import forestTheme from "../../tokens/themes/forest.json";
 
 export type TokenEntry = {
   path: string;
@@ -16,7 +18,7 @@ export type TokenEntry = {
   value: string;
 };
 
-type TokenNode = {
+export type TokenNode = {
   $type?: string;
   $value?: string | number;
   [key: string]: unknown;
@@ -54,6 +56,8 @@ export const PRIMITIVE_COLORS = tokenRows(primitivesColor as TokenNode);
 export const SEMANTIC_COLORS = tokenRows(semanticColor as TokenNode);
 export const DARK_OVERRIDES = tokenRows(semanticDark as TokenNode);
 export const SUNSET_OVERRIDES = tokenRows(sunsetTheme as TokenNode);
+export const OCEAN_OVERRIDES = tokenRows(oceanTheme as TokenNode);
+export const FOREST_OVERRIDES = tokenRows(forestTheme as TokenNode);
 export const DIMENSIONS = tokenRows(primitivesDimension as TokenNode);
 
 export const TOKEN_TOTAL =

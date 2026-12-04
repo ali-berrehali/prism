@@ -23,10 +23,18 @@ type Release = { version: string; title: string; status: string };
 const RELEASES: Release[] = [
   { version: "0.1.0", title: "Tokens + Button + Badge", status: "Shipped" },
   { version: "0.2.0", title: "Full component library + Storybook", status: "Shipped" },
-  { version: "0.3.0", title: "A11y checker + visual regression", status: "Phase 3" },
+  { version: "0.3.0", title: "Analytics + marketplace + checkout", status: "Phase 4" },
 ];
 
-export function DemoInteractive() {
+export function DemoInteractive({
+  tokenAdoption,
+  componentsUsed,
+  averageCoverage,
+}: {
+  tokenAdoption: number;
+  componentsUsed: number;
+  averageCoverage: number;
+}) {
   const { toast } = useToast();
   const [confirmOpen, setConfirmOpen] = useState(false);
   const [workspace, setWorkspace] = useState("Pulseboard");
@@ -39,9 +47,9 @@ export function DemoInteractive() {
         </h2>
         <Card>
           <div className="flex flex-col gap-4">
-            <Progress value={87} label="Token adoption" />
-            <Progress value={100} label="Component library" />
-            <Progress value={45} label="Phase 3 readiness" />
+            <Progress value={tokenAdoption} label="Token adoption" />
+            <Progress value={componentsUsed} label="Components in use" />
+            <Progress value={averageCoverage} label="Average theme coverage" />
           </div>
         </Card>
       </section>
@@ -108,8 +116,8 @@ export function DemoInteractive() {
         </h2>
         <Card>
           <div className="flex flex-wrap gap-3">
-            <Button onClick={() => toast("Release 0.2.0 shipped.", "success")}>
-              Ship 0.2.0
+            <Button onClick={() => toast("Release 0.3.0 shipped.", "success")}>
+              Ship 0.3.0
             </Button>
             <Button variant="secondary" onClick={() => toast("Token Studio is on the Tokens page.", "info")}>
               Open Token Studio

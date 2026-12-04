@@ -78,7 +78,7 @@ npm run visual         # Playwright visual-regression baselines (needs npm run b
 ## Accessibility
 
 WCAG 2.2 AA target. Baseline in [`docs/A11Y.md`](docs/A11Y.md):
-axe 0 violations per component (jsdom) and 0 violations on all 6 pages
+axe 0 violations per component (jsdom) and 0 violations on all 10 pages
 in the real-browser Playwright audit, every covered colour pair
 (34 pairs × 3 themes = 102 checks) ≥ 4.5:1 in all three themes
 (computed from the real token values, enforced by test). Live checker

@@ -10,8 +10,12 @@ const NAV = [
   { href: "/tokens", label: "Tokens" },
   { href: "/components", label: "Components" },
   { href: "/themes", label: "Themes" },
+  { href: "/analytics", label: "Analytics" },
+  { href: "/marketplace", label: "Marketplace" },
   { href: "/accessibility", label: "Accessibility" },
   { href: "/demo", label: "Demo product" },
+  { href: "/checkout", label: "Checkout demo" },
+  { href: "/settings", label: "Settings" },
 ] as const;
 
 /**
@@ -61,7 +65,7 @@ export function Shell({ children }: { children: React.ReactNode }) {
         </nav>
         <div className="mt-auto flex flex-col gap-3">
           <p className="text-xs text-ink-muted">
-            Prism 0.2.0 — 10 components, 109 tokens, 3 themes.
+            Prism 0.3.0 — 10 components, 109 tokens, 5 themes.
           </p>
           <ThemeToggle />
         </div>

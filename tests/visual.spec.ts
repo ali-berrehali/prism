@@ -9,7 +9,7 @@
  */
 import { expect, test } from "@playwright/test";
 
-const PAGES = ["/", "/tokens", "/components", "/themes", "/demo"] as const;
+const PAGES = ["/", "/tokens", "/components", "/themes", "/demo", "/analytics", "/marketplace", "/checkout", "/settings"] as const;
 
 for (const path of PAGES) {
   test(`visual: ${path}`, async ({ page }) => {

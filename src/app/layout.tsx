@@ -23,8 +23,10 @@ export const metadata: Metadata = {
 /**
  * Runs before first paint so the saved theme applies without a flash.
  * Reads localStorage, falls back to the OS preference, defaults to light.
+ * A persisted marketplace theme (saved only by an explicit Apply click)
+ * is restored as a <style> layer on top of the base theme.
  */
-const THEME_INIT_SCRIPT = `(function(){try{var t=localStorage.getItem("ds-theme");if(!t){t=window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";}document.documentElement.setAttribute("data-theme",t);}catch(e){}})();`;
+const THEME_INIT_SCRIPT = `(function(){try{var t=localStorage.getItem("ds-theme");if(!t){t=window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";}document.documentElement.setAttribute("data-theme",t);var m=localStorage.getItem("ds-marketplace-theme");if(m){var p=JSON.parse(m);var css=":root{";for(var k in p.variables){css+=k+":"+p.variables[k]+";";}css+="}";var s=document.createElement("style");s.id="marketplace-theme";s.textContent=css;document.head.appendChild(s);}}catch(e){}})();`;
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
