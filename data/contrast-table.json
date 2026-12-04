@@ -1,0 +1,345 @@
+{
+  "pairs": [
+    {
+      "fg": "color-text-default",
+      "bg": "color-surface-default",
+      "intent": "Body text on the default surface.",
+      "ratios": {
+        "light": 17.8525,
+        "dark": 17.0629,
+        "sunset": 14.7409
+      }
+    },
+    {
+      "fg": "color-text-default",
+      "bg": "color-surface-muted",
+      "intent": "Body text on a muted surface.",
+      "ratios": {
+        "light": 17.0629,
+        "dark": 13.9817,
+        "sunset": 13.6583
+      }
+    },
+    {
+      "fg": "color-text-default",
+      "bg": "color-surface-raised",
+      "intent": "Body text on a raised surface.",
+      "ratios": {
+        "light": 16.296,
+        "dark": 9.8968,
+        "sunset": 11.5628
+      }
+    },
+    {
+      "fg": "color-text-default",
+      "bg": "color-success-muted",
+      "intent": "Body text inside a muted success region.",
+      "ratios": {
+        "light": 15.7415,
+        "dark": 9.2894,
+        "sunset": 13.8
+      }
+    },
+    {
+      "fg": "color-text-default",
+      "bg": "color-warning-muted",
+      "intent": "Body text inside a muted warning region.",
+      "ratios": {
+        "light": 16.0325,
+        "dark": 8.671,
+        "sunset": 14.0552
+      }
+    },
+    {
+      "fg": "color-text-default",
+      "bg": "color-danger-muted",
+      "intent": "Body text inside a muted danger region.",
+      "ratios": {
+        "light": 14.8703,
+        "dark": 9.1434,
+        "sunset": 13.0363
+      }
+    },
+    {
+      "fg": "color-text-default",
+      "bg": "color-info-muted",
+      "intent": "Body text inside a muted info region.",
+      "ratios": {
+        "light": 15.5585,
+        "dark": 9.0398,
+        "sunset": 13.6396
+      }
+    },
+    {
+      "fg": "color-text-muted",
+      "bg": "color-surface-default",
+      "intent": "Secondary text on the default surface.",
+      "ratios": {
+        "light": 7.5777,
+        "dark": 12.0243,
+        "sunset": 8.8256
+      }
+    },
+    {
+      "fg": "color-text-muted",
+      "bg": "color-surface-muted",
+      "intent": "Secondary text on a muted surface.",
+      "ratios": {
+        "light": 7.2425,
+        "dark": 9.853,
+        "sunset": 8.1774
+      }
+    },
+    {
+      "fg": "color-text-muted",
+      "bg": "color-surface-raised",
+      "intent": "Secondary text on a raised surface (Badge neutral).",
+      "ratios": {
+        "light": 6.917,
+        "dark": 6.9743,
+        "sunset": 6.9228
+      }
+    },
+    {
+      "fg": "color-text-inverse",
+      "bg": "color-interactive-default",
+      "intent": "Inverse text on the primary fill.",
+      "ratios": {
+        "light": 5.6986,
+        "dark": 9.6702,
+        "sunset": 4.6971
+      }
+    },
+    {
+      "fg": "color-text-inverse",
+      "bg": "color-interactive-hover",
+      "intent": "Inverse text on the hover fill.",
+      "ratios": {
+        "light": 8.9826,
+        "dark": 15.0366,
+        "sunset": 6.2852
+      }
+    },
+    {
+      "fg": "color-interactive-on",
+      "bg": "color-interactive-default",
+      "intent": "Primary button label.",
+      "ratios": {
+        "light": 5.6986,
+        "dark": 9.6702,
+        "sunset": 4.6971
+      }
+    },
+    {
+      "fg": "color-interactive-on",
+      "bg": "color-interactive-hover",
+      "intent": "Primary button label, hover state.",
+      "ratios": {
+        "light": 8.9826,
+        "dark": 15.0366,
+        "sunset": 6.2852
+      }
+    },
+    {
+      "fg": "color-danger-on",
+      "bg": "color-danger-default",
+      "intent": "Danger button label.",
+      "ratios": {
+        "light": 4.6971,
+        "dark": 4.6971,
+        "sunset": 4.6971
+      }
+    },
+    {
+      "fg": "color-success-on",
+      "bg": "color-success-default",
+      "intent": "Label on a filled success surface.",
+      "ratios": {
+        "light": 5.3535,
+        "dark": 5.3535,
+        "sunset": 5.3535
+      }
+    },
+    {
+      "fg": "color-warning-on",
+      "bg": "color-warning-default",
+      "intent": "Label on a filled warning surface.",
+      "ratios": {
+        "light": 6.3321,
+        "dark": 6.3321,
+        "sunset": 6.3321
+      }
+    },
+    {
+      "fg": "color-info-on",
+      "bg": "color-info-default",
+      "intent": "Label on a filled info surface.",
+      "ratios": {
+        "light": 4.9258,
+        "dark": 4.9258,
+        "sunset": 4.9258
+      }
+    },
+    {
+      "fg": "color-success-text",
+      "bg": "color-success-muted",
+      "intent": "Success tone text (Badge/Toast).",
+      "ratios": {
+        "light": 4.8354,
+        "dark": 6.3764,
+        "sunset": 8.57
+      }
+    },
+    {
+      "fg": "color-success-text",
+      "bg": "color-surface-default",
+      "intent": "Success message on a card surface.",
+      "ratios": {
+        "light": 5.4839,
+        "dark": 11.7122,
+        "sunset": 9.1543
+      }
+    },
+    {
+      "fg": "color-success-text",
+      "bg": "color-surface-muted",
+      "intent": "Success message on a muted surface.",
+      "ratios": {
+        "light": 5.2414,
+        "dark": 9.5972,
+        "sunset": 8.4819
+      }
+    },
+    {
+      "fg": "color-success-text",
+      "bg": "color-surface-raised",
+      "intent": "Success message on a raised surface.",
+      "ratios": {
+        "light": 5.0058,
+        "dark": 6.7933,
+        "sunset": 7.1806
+      }
+    },
+    {
+      "fg": "color-warning-text",
+      "bg": "color-warning-muted",
+      "intent": "Warning tone text (Badge/Toast).",
+      "ratios": {
+        "light": 4.5097,
+        "dark": 6.2918,
+        "sunset": 8.1474
+      }
+    },
+    {
+      "fg": "color-warning-text",
+      "bg": "color-surface-default",
+      "intent": "Warning message on a card surface.",
+      "ratios": {
+        "light": 5.0216,
+        "dark": 12.3811,
+        "sunset": 8.5448
+      }
+    },
+    {
+      "fg": "color-warning-text",
+      "bg": "color-surface-muted",
+      "intent": "Warning message on a muted surface.",
+      "ratios": {
+        "light": 4.7995,
+        "dark": 10.1453,
+        "sunset": 7.9173
+      }
+    },
+    {
+      "fg": "color-warning-text",
+      "bg": "color-surface-raised",
+      "intent": "Warning message on a raised surface.",
+      "ratios": {
+        "light": 4.5838,
+        "dark": 7.1812,
+        "sunset": 6.7026
+      }
+    },
+    {
+      "fg": "color-danger-text",
+      "bg": "color-danger-muted",
+      "intent": "Danger tone text (Badge/Toast).",
+      "ratios": {
+        "light": 5.2352,
+        "dark": 5.0592,
+        "sunset": 5.2352
+      }
+    },
+    {
+      "fg": "color-danger-text",
+      "bg": "color-surface-default",
+      "intent": "Danger message on a card surface.",
+      "ratios": {
+        "light": 6.2852,
+        "dark": 9.4412,
+        "sunset": 5.9198
+      }
+    },
+    {
+      "fg": "color-danger-text",
+      "bg": "color-surface-muted",
+      "intent": "Danger message on a muted surface.",
+      "ratios": {
+        "light": 6.0072,
+        "dark": 7.7363,
+        "sunset": 5.485
+      }
+    },
+    {
+      "fg": "color-danger-text",
+      "bg": "color-surface-raised",
+      "intent": "Danger message on a raised surface.",
+      "ratios": {
+        "light": 5.7372,
+        "dark": 5.4761,
+        "sunset": 4.6435
+      }
+    },
+    {
+      "fg": "color-info-text",
+      "bg": "color-info-muted",
+      "intent": "Info tone text (Badge/Toast).",
+      "ratios": {
+        "light": 6.5911,
+        "dark": 5.6728,
+        "sunset": 6.5911
+      }
+    },
+    {
+      "fg": "color-info-text",
+      "bg": "color-surface-default",
+      "intent": "Info message on a card surface.",
+      "ratios": {
+        "light": 7.563,
+        "dark": 10.7076,
+        "sunset": 7.1233
+      }
+    },
+    {
+      "fg": "color-info-text",
+      "bg": "color-surface-muted",
+      "intent": "Info message on a muted surface.",
+      "ratios": {
+        "light": 7.2285,
+        "dark": 8.774,
+        "sunset": 6.6002
+      }
+    },
+    {
+      "fg": "color-info-text",
+      "bg": "color-surface-raised",
+      "intent": "Info message on a raised surface.",
+      "ratios": {
+        "light": 6.9036,
+        "dark": 6.2106,
+        "sunset": 5.5875
+      }
+    }
+  ],
+  "aaThreshold": 4.5
+}

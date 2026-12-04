@@ -49,3 +49,6 @@ jobs:
 
       - name: Real-browser keyboard checks (Modal trap, Tabs keys)
         run: npx playwright test tests/keyboard-a11y.spec.ts
+
+      - name: End-to-end suite (themes, token search, marketplace, checkout, analytics, exports)
+        run: npx playwright test tests/e2e.spec.ts

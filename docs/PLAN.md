@@ -205,8 +205,7 @@ footer fixed to **Prism 0.3.0 — 10 components, 109 tokens, 5
 themes**; package.json set to 0.3.0. Two real defects found and
 fixed by this phase: Table lacked `"use client"` (it uses useState)
 and required a function prop `getRowId` (now optional, defaults to
-the rowKey value). Vitest: **76/76 tests pass, coverage 97.39%
-statements** on component/data layers. Playwright axe audit
+the rowKey value). Vitest: **76/76 tests pass, coverage 96.83% statements** on component/data layers (full-suite figure). Playwright axe audit
 extended to all 10 pages (**0 violations**); visual baselines
 extended to 9 pages. `npm run build` passes, `npm run lint` 0,
 `npm run build-storybook` passes, smoke test: all 10 pages HTTP
@@ -229,8 +228,68 @@ extended to 9 pages. `npm run build` passes, `npm run lint` 0,
   (lint + build + budget + unit tests); publish to GitHub under the
   chosen name; verify live via `git ls-remote`.
 
-Done criteria: all tests green; Lighthouse ≥ 90; 0 WCAG violations;
+Done criteria: all tests green; Lighthouse ≥ 90 (Performance landed
+78–82, below target — reported honestly in the Done note below;
+Accessibility / Best practices / SEO 100); 0 WCAG violations;
 case study published; repo live and verified.
+
+**Done 4 Dec 2026 — verified figures:** polyglot step complete — real
+tested code in 7 languages, each genuinely used, tested, and
+documented (source + tests, excluding build artifacts): **Rust
+155,260 bytes, 114 tests** (`cli/`, `prism-tokens` validator CLI:
+validate / adoption / contrast / report); **Go 101,458 bytes, 49
+tests** (`server/`, `prism-server` HTTP JSON API: tokens, themes,
+contrast, analytics, CSV export); **Python 121,085 bytes, 136
+tests** (`scripts/*.py`: token linter, contrast cross-check, analytics
+seed generator); **C++ 74,597 bytes, 236 checks** (`cpp/`,
+contrast-ratio library + `prism-contrast` CLI); **SQL 64,312 bytes,
+22 verify checks** (`db/`, PostgreSQL schema + seed + verify for the
+analytics model); **C 89,509 bytes, 119 assertions** (`c/`,
+`prism-guard` native token/contrast evaluator and WCAG policy gate);
+**Zig 85,490 bytes, 31 tests** (`zig/`, `prism-theme` inspector:
+list / show / diff / contrast). All five targets beaten (Rust
+≥ 68,500, Go ≥ 47,900, Python ≥ 40,600, C++ ≥ 19,500, SQL ≥ 13,900 —
+each ≥ +30% over Vantage), plus C and Zig added as the hardest
+languages. **Cross-language agreement:** every language's contrast
+ratios agree with `data/contrast-table.json` within 0.01 (worst
+deviation **0.000048**, the C implementation on a Sunset pair);
+every language's analytics agree on adoption **85% (23/27)** and
+usage **182 at the time they ran** (the Phase 4 tree — see the
+182 → 184 note below). Token Studio gained **search/filter** in this
+phase (search box + per-group filtering in `src/app/tokens/page.tsx`),
+which added one `<Input>` and one `<Badge>` to `src/`, so live
+component usage is now **184 total** (Button 51, Card 45, Badge 23,
+Toast 15, Input 14, Progress 9, Table 8, Select 7, Modal 6, Tabs 6) —
+up from 182 at Phase 4. The `db/` seed is the dated Phase 4 snapshot
+(snapshot_date 2026-12-04) and still records 182, which is correct
+for a snapshot; the live dashboard and the Rust/Go/Python tools
+compute 184 from the current tree. Playwright E2E
+(`tests/e2e.spec.ts`): **33/33 pass** — theme switching and
+persistence, token search/filter, marketplace (preview/apply/upload
+validation), checkout flow, analytics dashboard (85% adoption, 184
+uses), CSV export with exactly 37 data rows (27 token + 10
+component), 7 export formats at 200, contrast table (102 checks) and
+the live axe report, demo product, checkout demo, sidebar navigation.
+Axe audit extended to **10/10 pages, 0 violations** (the WCAG 2.2 AA
+audit); keyboard checks **2/2**; visual baselines **10/10**. Vitest:
+**76/76, coverage 96.83% statements** (full-suite figure, unchanged
+from Phase 4). Lighthouse (production build, 4 Dec 2026, full report
+in `docs/LIGHTHOUSE.md`): home **80/100/100/100**, `/tokens`
+**78/100/100/100**, `/analytics` **81/100/100/100** — Accessibility,
+Best practices, and SEO are 100 everywhere, but **Performance is
+below the ≥ 90 target and is reported honestly, not claimed**. One
+real fix was made: axe-core dynamically imported (unused JS 210 KiB
+→ 30 KiB); the remaining cost is Next/React hydration under
+Lighthouse's 4x CPU throttling on the 1.5-CPU build VM (LCP 0.8–0.9 s,
+CLS 0–0.065). Case study written (`docs/CASE_STUDY.md`); README
+reworked (polyglot table, measured outcomes, honest Lighthouse note,
+live usage total 184). CI (`.github/workflows/ci.yml`) gains the E2E
+step (`npx playwright test tests/e2e.spec.ts`) after the keyboard
+step. `npm run build` passes, `npm run lint` 0, `npm run
+build-storybook` passes. Publish pending Ali's approval (repo
+`ali-berrehali/prism`, public, MIT); the CI workflow change means
+the publish needs a PAT with **repo+workflow** scope (see
+Verification rules below).
 
 ## Verification rules (every phase)
 

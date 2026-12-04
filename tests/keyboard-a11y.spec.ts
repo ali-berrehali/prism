@@ -27,6 +27,13 @@ test("keyboard: Modal focus trap cycles, reverses, escapes, and returns focus", 
   await page.goto("/accessibility");
   await page.waitForLoadState("networkidle");
 
+  // The page's own live axe report opens the Modal briefly while it
+  // scans it, then closes it. Wait for the report to finish and for
+  // the dialog to be gone, so the trap demo starts from a clean page
+  // (without this, the scan's modal can race the test under load).
+  await expect(page.getByText(/across 10 components/)).toBeVisible({ timeout: 30_000 });
+  await expect(page.getByRole("dialog")).toHaveCount(0, { timeout: 10_000 });
+
   const trigger = page.getByTestId("trap-demo-open");
   await trigger.click();
   const dialog = page.getByRole("dialog", { name: "Keyboard trap demo" });
@@ -64,6 +71,11 @@ test("keyboard: Modal focus trap cycles, reverses, escapes, and returns focus", 
 test("keyboard: Tabs arrow/Home/End navigation with roving tabindex", async ({ page }) => {
   await page.goto("/accessibility");
   await page.waitForLoadState("networkidle");
+
+  // Same guard as the Modal test above: let the page's live axe scan
+  // finish and its Modal close before driving the Tabs.
+  await expect(page.getByText(/across 10 components/)).toBeVisible({ timeout: 30_000 });
+  await expect(page.getByRole("dialog")).toHaveCount(0, { timeout: 10_000 });
 
   const tabs = page.getByTestId("keyboard-tabs").getByRole("tab");
   await expect(tabs).toHaveCount(3);

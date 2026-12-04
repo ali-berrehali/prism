@@ -1,0 +1,20 @@
+[package]
+name = "prism-tokens"
+version = "0.3.0"
+edition = "2021"
+description = "Prism token validator CLI: validates DTCG token sources, measures adoption, and checks WCAG contrast"
+license = "MIT"
+
+[[bin]]
+name = "prism-tokens"
+path = "src/main.rs"
+
+[lib]
+name = "prism_tokens"
+path = "src/lib.rs"
+
+[dependencies]
+serde_json = "=1.0.154"
+
+[profile.release]
+opt-level = 2

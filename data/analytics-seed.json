@@ -1,0 +1,2280 @@
+{
+  "generated_at": "2026-12-04T01:59:10+00:00",
+  "source": "Derived from tokens/, src/, and data/contrast-table.json.",
+  "summary": {
+    "token_adoption": {
+      "used": 23,
+      "total": 27,
+      "percent": 85,
+      "unused": [
+        "color.info.on",
+        "color.success.on",
+        "color.text.inverse",
+        "color.warning.on"
+      ]
+    },
+    "component_usage_total": 184,
+    "theme_coverage_average_percent": 43,
+    "contrast_checks": {
+      "total": 102,
+      "passing_aa": 102
+    }
+  },
+  "tokens": [
+    {
+      "path": "color.amber.100",
+      "kind": "primitive",
+      "type": "color",
+      "value": "#fef3c7",
+      "source": "tokens/primitives/color.json"
+    },
+    {
+      "path": "color.amber.300",
+      "kind": "primitive",
+      "type": "color",
+      "value": "#fcd34d",
+      "source": "tokens/primitives/color.json"
+    },
+    {
+      "path": "color.amber.500",
+      "kind": "primitive",
+      "type": "color",
+      "value": "#d97706",
+      "source": "tokens/primitives/color.json"
+    },
+    {
+      "path": "color.amber.700",
+      "kind": "primitive",
+      "type": "color",
+      "value": "#b45309",
+      "source": "tokens/primitives/color.json"
+    },
+    {
+      "path": "color.amber.900",
+      "kind": "primitive",
+      "type": "color",
+      "value": "#78350f",
+      "source": "tokens/primitives/color.json"
+    },
+    {
+      "path": "color.cyan.100",
+      "kind": "primitive",
+      "type": "color",
+      "value": "#cffafe",
+      "source": "tokens/primitives/color.json"
+    },
+    {
+      "path": "color.cyan.300",
+      "kind": "primitive",
+      "type": "color",
+      "value": "#67e8f9",
+      "source": "tokens/primitives/color.json"
+    },
+    {
+      "path": "color.cyan.500",
+      "kind": "primitive",
+      "type": "color",
+      "value": "#0891b2",
+      "source": "tokens/primitives/color.json"
+    },
+    {
+      "path": "color.cyan.700",
+      "kind": "primitive",
+      "type": "color",
+      "value": "#0e7490",
+      "source": "tokens/primitives/color.json"
+    },
+    {
+      "path": "color.cyan.900",
+      "kind": "primitive",
+      "type": "color",
+      "value": "#164e63",
+      "source": "tokens/primitives/color.json"
+    },
+    {
+      "path": "color.emerald.100",
+      "kind": "primitive",
+      "type": "color",
+      "value": "#d1fae5",
+      "source": "tokens/primitives/color.json"
+    },
+    {
+      "path": "color.emerald.300",
+      "kind": "primitive",
+      "type": "color",
+      "value": "#6ee7b7",
+      "source": "tokens/primitives/color.json"
+    },
+    {
+      "path": "color.emerald.500",
+      "kind": "primitive",
+      "type": "color",
+      "value": "#059669",
+      "source": "tokens/primitives/color.json"
+    },
+    {
+      "path": "color.emerald.700",
+      "kind": "primitive",
+      "type": "color",
+      "value": "#047857",
+      "source": "tokens/primitives/color.json"
+    },
+    {
+      "path": "color.emerald.900",
+      "kind": "primitive",
+      "type": "color",
+      "value": "#064e3b",
+      "source": "tokens/primitives/color.json"
+    },
+    {
+      "path": "color.lime.100",
+      "kind": "primitive",
+      "type": "color",
+      "value": "#ecfccb",
+      "source": "tokens/primitives/color.json"
+    },
+    {
+      "path": "color.lime.300",
+      "kind": "primitive",
+      "type": "color",
+      "value": "#bef264",
+      "source": "tokens/primitives/color.json"
+    },
+    {
+      "path": "color.lime.500",
+      "kind": "primitive",
+      "type": "color",
+      "value": "#65a30d",
+      "source": "tokens/primitives/color.json"
+    },
+    {
+      "path": "color.lime.700",
+      "kind": "primitive",
+      "type": "color",
+      "value": "#4d7c0f",
+      "source": "tokens/primitives/color.json"
+    },
+    {
+      "path": "color.lime.900",
+      "kind": "primitive",
+      "type": "color",
+      "value": "#1a2e05",
+      "source": "tokens/primitives/color.json"
+    },
+    {
+      "path": "color.neutral.0",
+      "kind": "primitive",
+      "type": "color",
+      "value": "#ffffff",
+      "source": "tokens/primitives/color.json"
+    },
+    {
+      "path": "color.neutral.100",
+      "kind": "primitive",
+      "type": "color",
+      "value": "#f1f5f9",
+      "source": "tokens/primitives/color.json"
+    },
+    {
+      "path": "color.neutral.1000",
+      "kind": "primitive",
+      "type": "color",
+      "value": "#020617",
+      "source": "tokens/primitives/color.json"
+    },
+    {
+      "path": "color.neutral.200",
+      "kind": "primitive",
+      "type": "color",
+      "value": "#e2e8f0",
+      "source": "tokens/primitives/color.json"
+    },
+    {
+      "path": "color.neutral.300",
+      "kind": "primitive",
+      "type": "color",
+      "value": "#cbd5e1",
+      "source": "tokens/primitives/color.json"
+    },
+    {
+      "path": "color.neutral.400",
+      "kind": "primitive",
+      "type": "color",
+      "value": "#94a3b8",
+      "source": "tokens/primitives/color.json"
+    },
+    {
+      "path": "color.neutral.50",
+      "kind": "primitive",
+      "type": "color",
+      "value": "#f8fafc",
+      "source": "tokens/primitives/color.json"
+    },
+    {
+      "path": "color.neutral.500",
+      "kind": "primitive",
+      "type": "color",
+      "value": "#64748b",
+      "source": "tokens/primitives/color.json"
+    },
+    {
+      "path": "color.neutral.600",
+      "kind": "primitive",
+      "type": "color",
+      "value": "#475569",
+      "source": "tokens/primitives/color.json"
+    },
+    {
+      "path": "color.neutral.700",
+      "kind": "primitive",
+      "type": "color",
+      "value": "#334155",
+      "source": "tokens/primitives/color.json"
+    },
+    {
+      "path": "color.neutral.800",
+      "kind": "primitive",
+      "type": "color",
+      "value": "#1e293b",
+      "source": "tokens/primitives/color.json"
+    },
+    {
+      "path": "color.neutral.900",
+      "kind": "primitive",
+      "type": "color",
+      "value": "#0f172a",
+      "source": "tokens/primitives/color.json"
+    },
+    {
+      "path": "color.rose.100",
+      "kind": "primitive",
+      "type": "color",
+      "value": "#ffe4e6",
+      "source": "tokens/primitives/color.json"
+    },
+    {
+      "path": "color.rose.300",
+      "kind": "primitive",
+      "type": "color",
+      "value": "#fda4af",
+      "source": "tokens/primitives/color.json"
+    },
+    {
+      "path": "color.rose.500",
+      "kind": "primitive",
+      "type": "color",
+      "value": "#e11d48",
+      "source": "tokens/primitives/color.json"
+    },
+    {
+      "path": "color.rose.700",
+      "kind": "primitive",
+      "type": "color",
+      "value": "#be123c",
+      "source": "tokens/primitives/color.json"
+    },
+    {
+      "path": "color.rose.900",
+      "kind": "primitive",
+      "type": "color",
+      "value": "#881337",
+      "source": "tokens/primitives/color.json"
+    },
+    {
+      "path": "color.sky.100",
+      "kind": "primitive",
+      "type": "color",
+      "value": "#e0f2fe",
+      "source": "tokens/primitives/color.json"
+    },
+    {
+      "path": "color.sky.300",
+      "kind": "primitive",
+      "type": "color",
+      "value": "#7dd3fc",
+      "source": "tokens/primitives/color.json"
+    },
+    {
+      "path": "color.sky.500",
+      "kind": "primitive",
+      "type": "color",
+      "value": "#0284c7",
+      "source": "tokens/primitives/color.json"
+    },
+    {
+      "path": "color.sky.700",
+      "kind": "primitive",
+      "type": "color",
+      "value": "#075985",
+      "source": "tokens/primitives/color.json"
+    },
+    {
+      "path": "color.sky.900",
+      "kind": "primitive",
+      "type": "color",
+      "value": "#0c4a6e",
+      "source": "tokens/primitives/color.json"
+    },
+    {
+      "path": "color.violet.100",
+      "kind": "primitive",
+      "type": "color",
+      "value": "#ede9fe",
+      "source": "tokens/primitives/color.json"
+    },
+    {
+      "path": "color.violet.300",
+      "kind": "primitive",
+      "type": "color",
+      "value": "#c4b5fd",
+      "source": "tokens/primitives/color.json"
+    },
+    {
+      "path": "color.violet.500",
+      "kind": "primitive",
+      "type": "color",
+      "value": "#7c3aed",
+      "source": "tokens/primitives/color.json"
+    },
+    {
+      "path": "color.violet.700",
+      "kind": "primitive",
+      "type": "color",
+      "value": "#5b21b6",
+      "source": "tokens/primitives/color.json"
+    },
+    {
+      "path": "color.violet.900",
+      "kind": "primitive",
+      "type": "color",
+      "value": "#2e1065",
+      "source": "tokens/primitives/color.json"
+    },
+    {
+      "path": "font.family.brand",
+      "kind": "dimension",
+      "type": "fontFamily",
+      "value": "\"Press Start 2P\", ui-monospace, monospace",
+      "source": "tokens/primitives/dimension.json"
+    },
+    {
+      "path": "font.family.sans",
+      "kind": "dimension",
+      "type": "fontFamily",
+      "value": "ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif",
+      "source": "tokens/primitives/dimension.json"
+    },
+    {
+      "path": "font.line-height.normal",
+      "kind": "dimension",
+      "type": "number",
+      "value": "1.5",
+      "source": "tokens/primitives/dimension.json"
+    },
+    {
+      "path": "font.line-height.relaxed",
+      "kind": "dimension",
+      "type": "number",
+      "value": "1.75",
+      "source": "tokens/primitives/dimension.json"
+    },
+    {
+      "path": "font.line-height.tight",
+      "kind": "dimension",
+      "type": "number",
+      "value": "1.25",
+      "source": "tokens/primitives/dimension.json"
+    },
+    {
+      "path": "font.size.2xl",
+      "kind": "dimension",
+      "type": "dimension",
+      "value": "24px",
+      "source": "tokens/primitives/dimension.json"
+    },
+    {
+      "path": "font.size.3xl",
+      "kind": "dimension",
+      "type": "dimension",
+      "value": "30px",
+      "source": "tokens/primitives/dimension.json"
+    },
+    {
+      "path": "font.size.4xl",
+      "kind": "dimension",
+      "type": "dimension",
+      "value": "36px",
+      "source": "tokens/primitives/dimension.json"
+    },
+    {
+      "path": "font.size.base",
+      "kind": "dimension",
+      "type": "dimension",
+      "value": "16px",
+      "source": "tokens/primitives/dimension.json"
+    },
+    {
+      "path": "font.size.lg",
+      "kind": "dimension",
+      "type": "dimension",
+      "value": "18px",
+      "source": "tokens/primitives/dimension.json"
+    },
+    {
+      "path": "font.size.sm",
+      "kind": "dimension",
+      "type": "dimension",
+      "value": "14px",
+      "source": "tokens/primitives/dimension.json"
+    },
+    {
+      "path": "font.size.xl",
+      "kind": "dimension",
+      "type": "dimension",
+      "value": "20px",
+      "source": "tokens/primitives/dimension.json"
+    },
+    {
+      "path": "font.size.xs",
+      "kind": "dimension",
+      "type": "dimension",
+      "value": "12px",
+      "source": "tokens/primitives/dimension.json"
+    },
+    {
+      "path": "font.weight.bold",
+      "kind": "dimension",
+      "type": "fontWeight",
+      "value": "700",
+      "source": "tokens/primitives/dimension.json"
+    },
+    {
+      "path": "font.weight.medium",
+      "kind": "dimension",
+      "type": "fontWeight",
+      "value": "500",
+      "source": "tokens/primitives/dimension.json"
+    },
+    {
+      "path": "font.weight.regular",
+      "kind": "dimension",
+      "type": "fontWeight",
+      "value": "400",
+      "source": "tokens/primitives/dimension.json"
+    },
+    {
+      "path": "font.weight.semibold",
+      "kind": "dimension",
+      "type": "fontWeight",
+      "value": "600",
+      "source": "tokens/primitives/dimension.json"
+    },
+    {
+      "path": "radius.full",
+      "kind": "dimension",
+      "type": "dimension",
+      "value": "9999px",
+      "source": "tokens/primitives/dimension.json"
+    },
+    {
+      "path": "radius.lg",
+      "kind": "dimension",
+      "type": "dimension",
+      "value": "12px",
+      "source": "tokens/primitives/dimension.json"
+    },
+    {
+      "path": "radius.md",
+      "kind": "dimension",
+      "type": "dimension",
+      "value": "8px",
+      "source": "tokens/primitives/dimension.json"
+    },
+    {
+      "path": "radius.sm",
+      "kind": "dimension",
+      "type": "dimension",
+      "value": "4px",
+      "source": "tokens/primitives/dimension.json"
+    },
+    {
+      "path": "radius.xl",
+      "kind": "dimension",
+      "type": "dimension",
+      "value": "16px",
+      "source": "tokens/primitives/dimension.json"
+    },
+    {
+      "path": "spacing.0",
+      "kind": "dimension",
+      "type": "dimension",
+      "value": "0px",
+      "source": "tokens/primitives/dimension.json"
+    },
+    {
+      "path": "spacing.1",
+      "kind": "dimension",
+      "type": "dimension",
+      "value": "4px",
+      "source": "tokens/primitives/dimension.json"
+    },
+    {
+      "path": "spacing.10",
+      "kind": "dimension",
+      "type": "dimension",
+      "value": "40px",
+      "source": "tokens/primitives/dimension.json"
+    },
+    {
+      "path": "spacing.12",
+      "kind": "dimension",
+      "type": "dimension",
+      "value": "48px",
+      "source": "tokens/primitives/dimension.json"
+    },
+    {
+      "path": "spacing.16",
+      "kind": "dimension",
+      "type": "dimension",
+      "value": "64px",
+      "source": "tokens/primitives/dimension.json"
+    },
+    {
+      "path": "spacing.2",
+      "kind": "dimension",
+      "type": "dimension",
+      "value": "8px",
+      "source": "tokens/primitives/dimension.json"
+    },
+    {
+      "path": "spacing.20",
+      "kind": "dimension",
+      "type": "dimension",
+      "value": "80px",
+      "source": "tokens/primitives/dimension.json"
+    },
+    {
+      "path": "spacing.24",
+      "kind": "dimension",
+      "type": "dimension",
+      "value": "96px",
+      "source": "tokens/primitives/dimension.json"
+    },
+    {
+      "path": "spacing.3",
+      "kind": "dimension",
+      "type": "dimension",
+      "value": "12px",
+      "source": "tokens/primitives/dimension.json"
+    },
+    {
+      "path": "spacing.4",
+      "kind": "dimension",
+      "type": "dimension",
+      "value": "16px",
+      "source": "tokens/primitives/dimension.json"
+    },
+    {
+      "path": "spacing.5",
+      "kind": "dimension",
+      "type": "dimension",
+      "value": "20px",
+      "source": "tokens/primitives/dimension.json"
+    },
+    {
+      "path": "spacing.6",
+      "kind": "dimension",
+      "type": "dimension",
+      "value": "24px",
+      "source": "tokens/primitives/dimension.json"
+    },
+    {
+      "path": "spacing.8",
+      "kind": "dimension",
+      "type": "dimension",
+      "value": "32px",
+      "source": "tokens/primitives/dimension.json"
+    },
+    {
+      "path": "color.border.default",
+      "kind": "semantic",
+      "type": "color",
+      "value": "{color.neutral.200}",
+      "source": "tokens/semantic/color.json"
+    },
+    {
+      "path": "color.border.strong",
+      "kind": "semantic",
+      "type": "color",
+      "value": "{color.neutral.300}",
+      "source": "tokens/semantic/color.json"
+    },
+    {
+      "path": "color.danger.default",
+      "kind": "semantic",
+      "type": "color",
+      "value": "{color.rose.500}",
+      "source": "tokens/semantic/color.json"
+    },
+    {
+      "path": "color.danger.muted",
+      "kind": "semantic",
+      "type": "color",
+      "value": "{color.rose.100}",
+      "source": "tokens/semantic/color.json"
+    },
+    {
+      "path": "color.danger.on",
+      "kind": "semantic",
+      "type": "color",
+      "value": "{color.neutral.0}",
+      "source": "tokens/semantic/color.json"
+    },
+    {
+      "path": "color.danger.text",
+      "kind": "semantic",
+      "type": "color",
+      "value": "{color.rose.700}",
+      "source": "tokens/semantic/color.json"
+    },
+    {
+      "path": "color.info.default",
+      "kind": "semantic",
+      "type": "color",
+      "value": "{color.sky.500}",
+      "source": "tokens/semantic/color.json"
+    },
+    {
+      "path": "color.info.muted",
+      "kind": "semantic",
+      "type": "color",
+      "value": "{color.sky.100}",
+      "source": "tokens/semantic/color.json"
+    },
+    {
+      "path": "color.info.on",
+      "kind": "semantic",
+      "type": "color",
+      "value": "{color.neutral.1000}",
+      "source": "tokens/semantic/color.json"
+    },
+    {
+      "path": "color.info.text",
+      "kind": "semantic",
+      "type": "color",
+      "value": "{color.sky.700}",
+      "source": "tokens/semantic/color.json"
+    },
+    {
+      "path": "color.interactive.default",
+      "kind": "semantic",
+      "type": "color",
+      "value": "{color.violet.500}",
+      "source": "tokens/semantic/color.json"
+    },
+    {
+      "path": "color.interactive.hover",
+      "kind": "semantic",
+      "type": "color",
+      "value": "{color.violet.700}",
+      "source": "tokens/semantic/color.json"
+    },
+    {
+      "path": "color.interactive.on",
+      "kind": "semantic",
+      "type": "color",
+      "value": "{color.neutral.0}",
+      "source": "tokens/semantic/color.json"
+    },
+    {
+      "path": "color.success.default",
+      "kind": "semantic",
+      "type": "color",
+      "value": "{color.emerald.500}",
+      "source": "tokens/semantic/color.json"
+    },
+    {
+      "path": "color.success.muted",
+      "kind": "semantic",
+      "type": "color",
+      "value": "{color.emerald.100}",
+      "source": "tokens/semantic/color.json"
+    },
+    {
+      "path": "color.success.on",
+      "kind": "semantic",
+      "type": "color",
+      "value": "{color.neutral.1000}",
+      "source": "tokens/semantic/color.json"
+    },
+    {
+      "path": "color.success.text",
+      "kind": "semantic",
+      "type": "color",
+      "value": "{color.emerald.700}",
+      "source": "tokens/semantic/color.json"
+    },
+    {
+      "path": "color.surface.default",
+      "kind": "semantic",
+      "type": "color",
+      "value": "{color.neutral.0}",
+      "source": "tokens/semantic/color.json"
+    },
+    {
+      "path": "color.surface.muted",
+      "kind": "semantic",
+      "type": "color",
+      "value": "{color.neutral.50}",
+      "source": "tokens/semantic/color.json"
+    },
+    {
+      "path": "color.surface.raised",
+      "kind": "semantic",
+      "type": "color",
+      "value": "{color.neutral.100}",
+      "source": "tokens/semantic/color.json"
+    },
+    {
+      "path": "color.text.default",
+      "kind": "semantic",
+      "type": "color",
+      "value": "{color.neutral.900}",
+      "source": "tokens/semantic/color.json"
+    },
+    {
+      "path": "color.text.inverse",
+      "kind": "semantic",
+      "type": "color",
+      "value": "{color.neutral.0}",
+      "source": "tokens/semantic/color.json"
+    },
+    {
+      "path": "color.text.muted",
+      "kind": "semantic",
+      "type": "color",
+      "value": "{color.neutral.600}",
+      "source": "tokens/semantic/color.json"
+    },
+    {
+      "path": "color.warning.default",
+      "kind": "semantic",
+      "type": "color",
+      "value": "{color.amber.500}",
+      "source": "tokens/semantic/color.json"
+    },
+    {
+      "path": "color.warning.muted",
+      "kind": "semantic",
+      "type": "color",
+      "value": "{color.amber.100}",
+      "source": "tokens/semantic/color.json"
+    },
+    {
+      "path": "color.warning.on",
+      "kind": "semantic",
+      "type": "color",
+      "value": "{color.neutral.1000}",
+      "source": "tokens/semantic/color.json"
+    },
+    {
+      "path": "color.warning.text",
+      "kind": "semantic",
+      "type": "color",
+      "value": "{color.amber.700}",
+      "source": "tokens/semantic/color.json"
+    },
+    {
+      "path": "color.border.default",
+      "kind": "override",
+      "type": "color",
+      "value": "{color.neutral.700}",
+      "source": "tokens/semantic/color.dark.json"
+    },
+    {
+      "path": "color.border.strong",
+      "kind": "override",
+      "type": "color",
+      "value": "{color.neutral.600}",
+      "source": "tokens/semantic/color.dark.json"
+    },
+    {
+      "path": "color.danger.muted",
+      "kind": "override",
+      "type": "color",
+      "value": "{color.rose.900}",
+      "source": "tokens/semantic/color.dark.json"
+    },
+    {
+      "path": "color.danger.text",
+      "kind": "override",
+      "type": "color",
+      "value": "{color.rose.300}",
+      "source": "tokens/semantic/color.dark.json"
+    },
+    {
+      "path": "color.info.muted",
+      "kind": "override",
+      "type": "color",
+      "value": "{color.sky.900}",
+      "source": "tokens/semantic/color.dark.json"
+    },
+    {
+      "path": "color.info.text",
+      "kind": "override",
+      "type": "color",
+      "value": "{color.sky.300}",
+      "source": "tokens/semantic/color.dark.json"
+    },
+    {
+      "path": "color.interactive.default",
+      "kind": "override",
+      "type": "color",
+      "value": "{color.violet.300}",
+      "source": "tokens/semantic/color.dark.json"
+    },
+    {
+      "path": "color.interactive.hover",
+      "kind": "override",
+      "type": "color",
+      "value": "{color.violet.100}",
+      "source": "tokens/semantic/color.dark.json"
+    },
+    {
+      "path": "color.interactive.on",
+      "kind": "override",
+      "type": "color",
+      "value": "{color.neutral.900}",
+      "source": "tokens/semantic/color.dark.json"
+    },
+    {
+      "path": "color.success.muted",
+      "kind": "override",
+      "type": "color",
+      "value": "{color.emerald.900}",
+      "source": "tokens/semantic/color.dark.json"
+    },
+    {
+      "path": "color.success.text",
+      "kind": "override",
+      "type": "color",
+      "value": "{color.emerald.300}",
+      "source": "tokens/semantic/color.dark.json"
+    },
+    {
+      "path": "color.surface.default",
+      "kind": "override",
+      "type": "color",
+      "value": "{color.neutral.900}",
+      "source": "tokens/semantic/color.dark.json"
+    },
+    {
+      "path": "color.surface.muted",
+      "kind": "override",
+      "type": "color",
+      "value": "{color.neutral.800}",
+      "source": "tokens/semantic/color.dark.json"
+    },
+    {
+      "path": "color.surface.raised",
+      "kind": "override",
+      "type": "color",
+      "value": "{color.neutral.700}",
+      "source": "tokens/semantic/color.dark.json"
+    },
+    {
+      "path": "color.text.default",
+      "kind": "override",
+      "type": "color",
+      "value": "{color.neutral.50}",
+      "source": "tokens/semantic/color.dark.json"
+    },
+    {
+      "path": "color.text.inverse",
+      "kind": "override",
+      "type": "color",
+      "value": "{color.neutral.900}",
+      "source": "tokens/semantic/color.dark.json"
+    },
+    {
+      "path": "color.text.muted",
+      "kind": "override",
+      "type": "color",
+      "value": "{color.neutral.300}",
+      "source": "tokens/semantic/color.dark.json"
+    },
+    {
+      "path": "color.warning.muted",
+      "kind": "override",
+      "type": "color",
+      "value": "{color.amber.900}",
+      "source": "tokens/semantic/color.dark.json"
+    },
+    {
+      "path": "color.warning.text",
+      "kind": "override",
+      "type": "color",
+      "value": "{color.amber.300}",
+      "source": "tokens/semantic/color.dark.json"
+    },
+    {
+      "path": "color.border.default",
+      "kind": "override",
+      "type": "color",
+      "value": "{color.amber.300}",
+      "source": "tokens/themes/sunset.json"
+    },
+    {
+      "path": "color.border.strong",
+      "kind": "override",
+      "type": "color",
+      "value": "{color.amber.500}",
+      "source": "tokens/themes/sunset.json"
+    },
+    {
+      "path": "color.interactive.default",
+      "kind": "override",
+      "type": "color",
+      "value": "{color.rose.500}",
+      "source": "tokens/themes/sunset.json"
+    },
+    {
+      "path": "color.interactive.hover",
+      "kind": "override",
+      "type": "color",
+      "value": "{color.rose.700}",
+      "source": "tokens/themes/sunset.json"
+    },
+    {
+      "path": "color.success.text",
+      "kind": "override",
+      "type": "color",
+      "value": "{color.emerald.900}",
+      "source": "tokens/themes/sunset.json"
+    },
+    {
+      "path": "color.surface.default",
+      "kind": "override",
+      "type": "color",
+      "value": "#fff7ed",
+      "source": "tokens/themes/sunset.json"
+    },
+    {
+      "path": "color.surface.muted",
+      "kind": "override",
+      "type": "color",
+      "value": "#ffedd5",
+      "source": "tokens/themes/sunset.json"
+    },
+    {
+      "path": "color.surface.raised",
+      "kind": "override",
+      "type": "color",
+      "value": "#fed7aa",
+      "source": "tokens/themes/sunset.json"
+    },
+    {
+      "path": "color.text.default",
+      "kind": "override",
+      "type": "color",
+      "value": "#431407",
+      "source": "tokens/themes/sunset.json"
+    },
+    {
+      "path": "color.text.muted",
+      "kind": "override",
+      "type": "color",
+      "value": "#7c2d12",
+      "source": "tokens/themes/sunset.json"
+    },
+    {
+      "path": "color.warning.text",
+      "kind": "override",
+      "type": "color",
+      "value": "{color.amber.900}",
+      "source": "tokens/themes/sunset.json"
+    },
+    {
+      "path": "color.border.default",
+      "kind": "override",
+      "type": "color",
+      "value": "{color.sky.300}",
+      "source": "tokens/themes/ocean.json"
+    },
+    {
+      "path": "color.border.strong",
+      "kind": "override",
+      "type": "color",
+      "value": "{color.sky.500}",
+      "source": "tokens/themes/ocean.json"
+    },
+    {
+      "path": "color.danger.text",
+      "kind": "override",
+      "type": "color",
+      "value": "{color.rose.700}",
+      "source": "tokens/themes/ocean.json"
+    },
+    {
+      "path": "color.info.text",
+      "kind": "override",
+      "type": "color",
+      "value": "{color.sky.700}",
+      "source": "tokens/themes/ocean.json"
+    },
+    {
+      "path": "color.interactive.default",
+      "kind": "override",
+      "type": "color",
+      "value": "{color.sky.700}",
+      "source": "tokens/themes/ocean.json"
+    },
+    {
+      "path": "color.interactive.hover",
+      "kind": "override",
+      "type": "color",
+      "value": "{color.sky.900}",
+      "source": "tokens/themes/ocean.json"
+    },
+    {
+      "path": "color.interactive.on",
+      "kind": "override",
+      "type": "color",
+      "value": "{color.neutral.0}",
+      "source": "tokens/themes/ocean.json"
+    },
+    {
+      "path": "color.success.text",
+      "kind": "override",
+      "type": "color",
+      "value": "{color.emerald.900}",
+      "source": "tokens/themes/ocean.json"
+    },
+    {
+      "path": "color.surface.default",
+      "kind": "override",
+      "type": "color",
+      "value": "#f0f9ff",
+      "source": "tokens/themes/ocean.json"
+    },
+    {
+      "path": "color.surface.muted",
+      "kind": "override",
+      "type": "color",
+      "value": "{color.sky.100}",
+      "source": "tokens/themes/ocean.json"
+    },
+    {
+      "path": "color.surface.raised",
+      "kind": "override",
+      "type": "color",
+      "value": "#bae6fd",
+      "source": "tokens/themes/ocean.json"
+    },
+    {
+      "path": "color.text.default",
+      "kind": "override",
+      "type": "color",
+      "value": "{color.sky.900}",
+      "source": "tokens/themes/ocean.json"
+    },
+    {
+      "path": "color.text.muted",
+      "kind": "override",
+      "type": "color",
+      "value": "{color.sky.700}",
+      "source": "tokens/themes/ocean.json"
+    },
+    {
+      "path": "color.warning.text",
+      "kind": "override",
+      "type": "color",
+      "value": "{color.amber.900}",
+      "source": "tokens/themes/ocean.json"
+    },
+    {
+      "path": "color.border.default",
+      "kind": "override",
+      "type": "color",
+      "value": "{color.emerald.300}",
+      "source": "tokens/themes/forest.json"
+    },
+    {
+      "path": "color.border.strong",
+      "kind": "override",
+      "type": "color",
+      "value": "{color.emerald.500}",
+      "source": "tokens/themes/forest.json"
+    },
+    {
+      "path": "color.danger.text",
+      "kind": "override",
+      "type": "color",
+      "value": "{color.rose.700}",
+      "source": "tokens/themes/forest.json"
+    },
+    {
+      "path": "color.info.text",
+      "kind": "override",
+      "type": "color",
+      "value": "{color.sky.700}",
+      "source": "tokens/themes/forest.json"
+    },
+    {
+      "path": "color.interactive.default",
+      "kind": "override",
+      "type": "color",
+      "value": "{color.emerald.700}",
+      "source": "tokens/themes/forest.json"
+    },
+    {
+      "path": "color.interactive.hover",
+      "kind": "override",
+      "type": "color",
+      "value": "{color.emerald.900}",
+      "source": "tokens/themes/forest.json"
+    },
+    {
+      "path": "color.interactive.on",
+      "kind": "override",
+      "type": "color",
+      "value": "{color.neutral.0}",
+      "source": "tokens/themes/forest.json"
+    },
+    {
+      "path": "color.success.text",
+      "kind": "override",
+      "type": "color",
+      "value": "{color.emerald.900}",
+      "source": "tokens/themes/forest.json"
+    },
+    {
+      "path": "color.surface.default",
+      "kind": "override",
+      "type": "color",
+      "value": "#f0fdf4",
+      "source": "tokens/themes/forest.json"
+    },
+    {
+      "path": "color.surface.muted",
+      "kind": "override",
+      "type": "color",
+      "value": "{color.emerald.100}",
+      "source": "tokens/themes/forest.json"
+    },
+    {
+      "path": "color.surface.raised",
+      "kind": "override",
+      "type": "color",
+      "value": "#bbf7d0",
+      "source": "tokens/themes/forest.json"
+    },
+    {
+      "path": "color.text.default",
+      "kind": "override",
+      "type": "color",
+      "value": "{color.emerald.900}",
+      "source": "tokens/themes/forest.json"
+    },
+    {
+      "path": "color.text.muted",
+      "kind": "override",
+      "type": "color",
+      "value": "{color.emerald.700}",
+      "source": "tokens/themes/forest.json"
+    },
+    {
+      "path": "color.warning.text",
+      "kind": "override",
+      "type": "color",
+      "value": "{color.amber.900}",
+      "source": "tokens/themes/forest.json"
+    }
+  ],
+  "themes": [
+    {
+      "id": "light",
+      "name": "Light",
+      "is_builtin": true
+    },
+    {
+      "id": "dark",
+      "name": "Dark",
+      "is_builtin": true
+    },
+    {
+      "id": "sunset",
+      "name": "Sunset",
+      "is_builtin": true
+    },
+    {
+      "id": "ocean",
+      "name": "Ocean",
+      "is_builtin": false
+    },
+    {
+      "id": "forest",
+      "name": "Forest",
+      "is_builtin": false
+    }
+  ],
+  "token_adoption": [
+    {
+      "snapshot_date": "2026-12-04",
+      "token_path": "color.border.default",
+      "used": true
+    },
+    {
+      "snapshot_date": "2026-12-04",
+      "token_path": "color.border.strong",
+      "used": true
+    },
+    {
+      "snapshot_date": "2026-12-04",
+      "token_path": "color.danger.default",
+      "used": true
+    },
+    {
+      "snapshot_date": "2026-12-04",
+      "token_path": "color.danger.muted",
+      "used": true
+    },
+    {
+      "snapshot_date": "2026-12-04",
+      "token_path": "color.danger.on",
+      "used": true
+    },
+    {
+      "snapshot_date": "2026-12-04",
+      "token_path": "color.danger.text",
+      "used": true
+    },
+    {
+      "snapshot_date": "2026-12-04",
+      "token_path": "color.info.default",
+      "used": true
+    },
+    {
+      "snapshot_date": "2026-12-04",
+      "token_path": "color.info.muted",
+      "used": true
+    },
+    {
+      "snapshot_date": "2026-12-04",
+      "token_path": "color.info.on",
+      "used": false
+    },
+    {
+      "snapshot_date": "2026-12-04",
+      "token_path": "color.info.text",
+      "used": true
+    },
+    {
+      "snapshot_date": "2026-12-04",
+      "token_path": "color.interactive.default",
+      "used": true
+    },
+    {
+      "snapshot_date": "2026-12-04",
+      "token_path": "color.interactive.hover",
+      "used": true
+    },
+    {
+      "snapshot_date": "2026-12-04",
+      "token_path": "color.interactive.on",
+      "used": true
+    },
+    {
+      "snapshot_date": "2026-12-04",
+      "token_path": "color.success.default",
+      "used": true
+    },
+    {
+      "snapshot_date": "2026-12-04",
+      "token_path": "color.success.muted",
+      "used": true
+    },
+    {
+      "snapshot_date": "2026-12-04",
+      "token_path": "color.success.on",
+      "used": false
+    },
+    {
+      "snapshot_date": "2026-12-04",
+      "token_path": "color.success.text",
+      "used": true
+    },
+    {
+      "snapshot_date": "2026-12-04",
+      "token_path": "color.surface.default",
+      "used": true
+    },
+    {
+      "snapshot_date": "2026-12-04",
+      "token_path": "color.surface.muted",
+      "used": true
+    },
+    {
+      "snapshot_date": "2026-12-04",
+      "token_path": "color.surface.raised",
+      "used": true
+    },
+    {
+      "snapshot_date": "2026-12-04",
+      "token_path": "color.text.default",
+      "used": true
+    },
+    {
+      "snapshot_date": "2026-12-04",
+      "token_path": "color.text.inverse",
+      "used": false
+    },
+    {
+      "snapshot_date": "2026-12-04",
+      "token_path": "color.text.muted",
+      "used": true
+    },
+    {
+      "snapshot_date": "2026-12-04",
+      "token_path": "color.warning.default",
+      "used": true
+    },
+    {
+      "snapshot_date": "2026-12-04",
+      "token_path": "color.warning.muted",
+      "used": true
+    },
+    {
+      "snapshot_date": "2026-12-04",
+      "token_path": "color.warning.on",
+      "used": false
+    },
+    {
+      "snapshot_date": "2026-12-04",
+      "token_path": "color.warning.text",
+      "used": true
+    }
+  ],
+  "component_usage": [
+    {
+      "snapshot_date": "2026-12-04",
+      "component": "Button",
+      "uses": 51,
+      "usage_count": 51
+    },
+    {
+      "snapshot_date": "2026-12-04",
+      "component": "Badge",
+      "uses": 23,
+      "usage_count": 23
+    },
+    {
+      "snapshot_date": "2026-12-04",
+      "component": "Card",
+      "uses": 45,
+      "usage_count": 45
+    },
+    {
+      "snapshot_date": "2026-12-04",
+      "component": "Input",
+      "uses": 14,
+      "usage_count": 14
+    },
+    {
+      "snapshot_date": "2026-12-04",
+      "component": "Select",
+      "uses": 7,
+      "usage_count": 7
+    },
+    {
+      "snapshot_date": "2026-12-04",
+      "component": "Table",
+      "uses": 8,
+      "usage_count": 8
+    },
+    {
+      "snapshot_date": "2026-12-04",
+      "component": "Modal",
+      "uses": 6,
+      "usage_count": 6
+    },
+    {
+      "snapshot_date": "2026-12-04",
+      "component": "Toast",
+      "uses": 15,
+      "usage_count": 15
+    },
+    {
+      "snapshot_date": "2026-12-04",
+      "component": "Tabs",
+      "uses": 6,
+      "usage_count": 6
+    },
+    {
+      "snapshot_date": "2026-12-04",
+      "component": "Progress",
+      "uses": 9,
+      "usage_count": 9
+    }
+  ],
+  "theme_coverage": [
+    {
+      "snapshot_date": "2026-12-04",
+      "theme_id": "light",
+      "theme_name": "Light",
+      "overrides": 0,
+      "total": 27,
+      "percent": 0
+    },
+    {
+      "snapshot_date": "2026-12-04",
+      "theme_id": "dark",
+      "theme_name": "Dark",
+      "overrides": 19,
+      "total": 27,
+      "percent": 70
+    },
+    {
+      "snapshot_date": "2026-12-04",
+      "theme_id": "sunset",
+      "theme_name": "Sunset",
+      "overrides": 11,
+      "total": 27,
+      "percent": 41
+    },
+    {
+      "snapshot_date": "2026-12-04",
+      "theme_id": "ocean",
+      "theme_name": "Ocean",
+      "overrides": 14,
+      "total": 27,
+      "percent": 52
+    },
+    {
+      "snapshot_date": "2026-12-04",
+      "theme_id": "forest",
+      "theme_name": "Forest",
+      "overrides": 14,
+      "total": 27,
+      "percent": 52
+    }
+  ],
+  "contrast_checks": [
+    {
+      "fg": "color-text-default",
+      "bg": "color-surface-default",
+      "theme": "light",
+      "ratio": 17.8525,
+      "passes_aa": true,
+      "intent": "Body text on the default surface."
+    },
+    {
+      "fg": "color-text-default",
+      "bg": "color-surface-default",
+      "theme": "dark",
+      "ratio": 17.0629,
+      "passes_aa": true,
+      "intent": "Body text on the default surface."
+    },
+    {
+      "fg": "color-text-default",
+      "bg": "color-surface-default",
+      "theme": "sunset",
+      "ratio": 14.7409,
+      "passes_aa": true,
+      "intent": "Body text on the default surface."
+    },
+    {
+      "fg": "color-text-default",
+      "bg": "color-surface-muted",
+      "theme": "light",
+      "ratio": 17.0629,
+      "passes_aa": true,
+      "intent": "Body text on a muted surface."
+    },
+    {
+      "fg": "color-text-default",
+      "bg": "color-surface-muted",
+      "theme": "dark",
+      "ratio": 13.9817,
+      "passes_aa": true,
+      "intent": "Body text on a muted surface."
+    },
+    {
+      "fg": "color-text-default",
+      "bg": "color-surface-muted",
+      "theme": "sunset",
+      "ratio": 13.6583,
+      "passes_aa": true,
+      "intent": "Body text on a muted surface."
+    },
+    {
+      "fg": "color-text-default",
+      "bg": "color-surface-raised",
+      "theme": "light",
+      "ratio": 16.296,
+      "passes_aa": true,
+      "intent": "Body text on a raised surface."
+    },
+    {
+      "fg": "color-text-default",
+      "bg": "color-surface-raised",
+      "theme": "dark",
+      "ratio": 9.8968,
+      "passes_aa": true,
+      "intent": "Body text on a raised surface."
+    },
+    {
+      "fg": "color-text-default",
+      "bg": "color-surface-raised",
+      "theme": "sunset",
+      "ratio": 11.5628,
+      "passes_aa": true,
+      "intent": "Body text on a raised surface."
+    },
+    {
+      "fg": "color-text-default",
+      "bg": "color-success-muted",
+      "theme": "light",
+      "ratio": 15.7415,
+      "passes_aa": true,
+      "intent": "Body text inside a muted success region."
+    },
+    {
+      "fg": "color-text-default",
+      "bg": "color-success-muted",
+      "theme": "dark",
+      "ratio": 9.2894,
+      "passes_aa": true,
+      "intent": "Body text inside a muted success region."
+    },
+    {
+      "fg": "color-text-default",
+      "bg": "color-success-muted",
+      "theme": "sunset",
+      "ratio": 13.8,
+      "passes_aa": true,
+      "intent": "Body text inside a muted success region."
+    },
+    {
+      "fg": "color-text-default",
+      "bg": "color-warning-muted",
+      "theme": "light",
+      "ratio": 16.0325,
+      "passes_aa": true,
+      "intent": "Body text inside a muted warning region."
+    },
+    {
+      "fg": "color-text-default",
+      "bg": "color-warning-muted",
+      "theme": "dark",
+      "ratio": 8.671,
+      "passes_aa": true,
+      "intent": "Body text inside a muted warning region."
+    },
+    {
+      "fg": "color-text-default",
+      "bg": "color-warning-muted",
+      "theme": "sunset",
+      "ratio": 14.0552,
+      "passes_aa": true,
+      "intent": "Body text inside a muted warning region."
+    },
+    {
+      "fg": "color-text-default",
+      "bg": "color-danger-muted",
+      "theme": "light",
+      "ratio": 14.8703,
+      "passes_aa": true,
+      "intent": "Body text inside a muted danger region."
+    },
+    {
+      "fg": "color-text-default",
+      "bg": "color-danger-muted",
+      "theme": "dark",
+      "ratio": 9.1434,
+      "passes_aa": true,
+      "intent": "Body text inside a muted danger region."
+    },
+    {
+      "fg": "color-text-default",
+      "bg": "color-danger-muted",
+      "theme": "sunset",
+      "ratio": 13.0363,
+      "passes_aa": true,
+      "intent": "Body text inside a muted danger region."
+    },
+    {
+      "fg": "color-text-default",
+      "bg": "color-info-muted",
+      "theme": "light",
+      "ratio": 15.5585,
+      "passes_aa": true,
+      "intent": "Body text inside a muted info region."
+    },
+    {
+      "fg": "color-text-default",
+      "bg": "color-info-muted",
+      "theme": "dark",
+      "ratio": 9.0398,
+      "passes_aa": true,
+      "intent": "Body text inside a muted info region."
+    },
+    {
+      "fg": "color-text-default",
+      "bg": "color-info-muted",
+      "theme": "sunset",
+      "ratio": 13.6396,
+      "passes_aa": true,
+      "intent": "Body text inside a muted info region."
+    },
+    {
+      "fg": "color-text-muted",
+      "bg": "color-surface-default",
+      "theme": "light",
+      "ratio": 7.5777,
+      "passes_aa": true,
+      "intent": "Secondary text on the default surface."
+    },
+    {
+      "fg": "color-text-muted",
+      "bg": "color-surface-default",
+      "theme": "dark",
+      "ratio": 12.0243,
+      "passes_aa": true,
+      "intent": "Secondary text on the default surface."
+    },
+    {
+      "fg": "color-text-muted",
+      "bg": "color-surface-default",
+      "theme": "sunset",
+      "ratio": 8.8256,
+      "passes_aa": true,
+      "intent": "Secondary text on the default surface."
+    },
+    {
+      "fg": "color-text-muted",
+      "bg": "color-surface-muted",
+      "theme": "light",
+      "ratio": 7.2425,
+      "passes_aa": true,
+      "intent": "Secondary text on a muted surface."
+    },
+    {
+      "fg": "color-text-muted",
+      "bg": "color-surface-muted",
+      "theme": "dark",
+      "ratio": 9.853,
+      "passes_aa": true,
+      "intent": "Secondary text on a muted surface."
+    },
+    {
+      "fg": "color-text-muted",
+      "bg": "color-surface-muted",
+      "theme": "sunset",
+      "ratio": 8.1774,
+      "passes_aa": true,
+      "intent": "Secondary text on a muted surface."
+    },
+    {
+      "fg": "color-text-muted",
+      "bg": "color-surface-raised",
+      "theme": "light",
+      "ratio": 6.917,
+      "passes_aa": true,
+      "intent": "Secondary text on a raised surface (Badge neutral)."
+    },
+    {
+      "fg": "color-text-muted",
+      "bg": "color-surface-raised",
+      "theme": "dark",
+      "ratio": 6.9743,
+      "passes_aa": true,
+      "intent": "Secondary text on a raised surface (Badge neutral)."
+    },
+    {
+      "fg": "color-text-muted",
+      "bg": "color-surface-raised",
+      "theme": "sunset",
+      "ratio": 6.9228,
+      "passes_aa": true,
+      "intent": "Secondary text on a raised surface (Badge neutral)."
+    },
+    {
+      "fg": "color-text-inverse",
+      "bg": "color-interactive-default",
+      "theme": "light",
+      "ratio": 5.6986,
+      "passes_aa": true,
+      "intent": "Inverse text on the primary fill."
+    },
+    {
+      "fg": "color-text-inverse",
+      "bg": "color-interactive-default",
+      "theme": "dark",
+      "ratio": 9.6702,
+      "passes_aa": true,
+      "intent": "Inverse text on the primary fill."
+    },
+    {
+      "fg": "color-text-inverse",
+      "bg": "color-interactive-default",
+      "theme": "sunset",
+      "ratio": 4.6971,
+      "passes_aa": true,
+      "intent": "Inverse text on the primary fill."
+    },
+    {
+      "fg": "color-text-inverse",
+      "bg": "color-interactive-hover",
+      "theme": "light",
+      "ratio": 8.9826,
+      "passes_aa": true,
+      "intent": "Inverse text on the hover fill."
+    },
+    {
+      "fg": "color-text-inverse",
+      "bg": "color-interactive-hover",
+      "theme": "dark",
+      "ratio": 15.0366,
+      "passes_aa": true,
+      "intent": "Inverse text on the hover fill."
+    },
+    {
+      "fg": "color-text-inverse",
+      "bg": "color-interactive-hover",
+      "theme": "sunset",
+      "ratio": 6.2852,
+      "passes_aa": true,
+      "intent": "Inverse text on the hover fill."
+    },
+    {
+      "fg": "color-interactive-on",
+      "bg": "color-interactive-default",
+      "theme": "light",
+      "ratio": 5.6986,
+      "passes_aa": true,
+      "intent": "Primary button label."
+    },
+    {
+      "fg": "color-interactive-on",
+      "bg": "color-interactive-default",
+      "theme": "dark",
+      "ratio": 9.6702,
+      "passes_aa": true,
+      "intent": "Primary button label."
+    },
+    {
+      "fg": "color-interactive-on",
+      "bg": "color-interactive-default",
+      "theme": "sunset",
+      "ratio": 4.6971,
+      "passes_aa": true,
+      "intent": "Primary button label."
+    },
+    {
+      "fg": "color-interactive-on",
+      "bg": "color-interactive-hover",
+      "theme": "light",
+      "ratio": 8.9826,
+      "passes_aa": true,
+      "intent": "Primary button label, hover state."
+    },
+    {
+      "fg": "color-interactive-on",
+      "bg": "color-interactive-hover",
+      "theme": "dark",
+      "ratio": 15.0366,
+      "passes_aa": true,
+      "intent": "Primary button label, hover state."
+    },
+    {
+      "fg": "color-interactive-on",
+      "bg": "color-interactive-hover",
+      "theme": "sunset",
+      "ratio": 6.2852,
+      "passes_aa": true,
+      "intent": "Primary button label, hover state."
+    },
+    {
+      "fg": "color-danger-on",
+      "bg": "color-danger-default",
+      "theme": "light",
+      "ratio": 4.6971,
+      "passes_aa": true,
+      "intent": "Danger button label."
+    },
+    {
+      "fg": "color-danger-on",
+      "bg": "color-danger-default",
+      "theme": "dark",
+      "ratio": 4.6971,
+      "passes_aa": true,
+      "intent": "Danger button label."
+    },
+    {
+      "fg": "color-danger-on",
+      "bg": "color-danger-default",
+      "theme": "sunset",
+      "ratio": 4.6971,
+      "passes_aa": true,
+      "intent": "Danger button label."
+    },
+    {
+      "fg": "color-success-on",
+      "bg": "color-success-default",
+      "theme": "light",
+      "ratio": 5.3535,
+      "passes_aa": true,
+      "intent": "Label on a filled success surface."
+    },
+    {
+      "fg": "color-success-on",
+      "bg": "color-success-default",
+      "theme": "dark",
+      "ratio": 5.3535,
+      "passes_aa": true,
+      "intent": "Label on a filled success surface."
+    },
+    {
+      "fg": "color-success-on",
+      "bg": "color-success-default",
+      "theme": "sunset",
+      "ratio": 5.3535,
+      "passes_aa": true,
+      "intent": "Label on a filled success surface."
+    },
+    {
+      "fg": "color-warning-on",
+      "bg": "color-warning-default",
+      "theme": "light",
+      "ratio": 6.3321,
+      "passes_aa": true,
+      "intent": "Label on a filled warning surface."
+    },
+    {
+      "fg": "color-warning-on",
+      "bg": "color-warning-default",
+      "theme": "dark",
+      "ratio": 6.3321,
+      "passes_aa": true,
+      "intent": "Label on a filled warning surface."
+    },
+    {
+      "fg": "color-warning-on",
+      "bg": "color-warning-default",
+      "theme": "sunset",
+      "ratio": 6.3321,
+      "passes_aa": true,
+      "intent": "Label on a filled warning surface."
+    },
+    {
+      "fg": "color-info-on",
+      "bg": "color-info-default",
+      "theme": "light",
+      "ratio": 4.9258,
+      "passes_aa": true,
+      "intent": "Label on a filled info surface."
+    },
+    {
+      "fg": "color-info-on",
+      "bg": "color-info-default",
+      "theme": "dark",
+      "ratio": 4.9258,
+      "passes_aa": true,
+      "intent": "Label on a filled info surface."
+    },
+    {
+      "fg": "color-info-on",
+      "bg": "color-info-default",
+      "theme": "sunset",
+      "ratio": 4.9258,
+      "passes_aa": true,
+      "intent": "Label on a filled info surface."
+    },
+    {
+      "fg": "color-success-text",
+      "bg": "color-success-muted",
+      "theme": "light",
+      "ratio": 4.8354,
+      "passes_aa": true,
+      "intent": "Success tone text (Badge/Toast)."
+    },
+    {
+      "fg": "color-success-text",
+      "bg": "color-success-muted",
+      "theme": "dark",
+      "ratio": 6.3764,
+      "passes_aa": true,
+      "intent": "Success tone text (Badge/Toast)."
+    },
+    {
+      "fg": "color-success-text",
+      "bg": "color-success-muted",
+      "theme": "sunset",
+      "ratio": 8.57,
+      "passes_aa": true,
+      "intent": "Success tone text (Badge/Toast)."
+    },
+    {
+      "fg": "color-success-text",
+      "bg": "color-surface-default",
+      "theme": "light",
+      "ratio": 5.4839,
+      "passes_aa": true,
+      "intent": "Success message on a card surface."
+    },
+    {
+      "fg": "color-success-text",
+      "bg": "color-surface-default",
+      "theme": "dark",
+      "ratio": 11.7122,
+      "passes_aa": true,
+      "intent": "Success message on a card surface."
+    },
+    {
+      "fg": "color-success-text",
+      "bg": "color-surface-default",
+      "theme": "sunset",
+      "ratio": 9.1543,
+      "passes_aa": true,
+      "intent": "Success message on a card surface."
+    },
+    {
+      "fg": "color-success-text",
+      "bg": "color-surface-muted",
+      "theme": "light",
+      "ratio": 5.2414,
+      "passes_aa": true,
+      "intent": "Success message on a muted surface."
+    },
+    {
+      "fg": "color-success-text",
+      "bg": "color-surface-muted",
+      "theme": "dark",
+      "ratio": 9.5972,
+      "passes_aa": true,
+      "intent": "Success message on a muted surface."
+    },
+    {
+      "fg": "color-success-text",
+      "bg": "color-surface-muted",
+      "theme": "sunset",
+      "ratio": 8.4819,
+      "passes_aa": true,
+      "intent": "Success message on a muted surface."
+    },
+    {
+      "fg": "color-success-text",
+      "bg": "color-surface-raised",
+      "theme": "light",
+      "ratio": 5.0058,
+      "passes_aa": true,
+      "intent": "Success message on a raised surface."
+    },
+    {
+      "fg": "color-success-text",
+      "bg": "color-surface-raised",
+      "theme": "dark",
+      "ratio": 6.7933,
+      "passes_aa": true,
+      "intent": "Success message on a raised surface."
+    },
+    {
+      "fg": "color-success-text",
+      "bg": "color-surface-raised",
+      "theme": "sunset",
+      "ratio": 7.1806,
+      "passes_aa": true,
+      "intent": "Success message on a raised surface."
+    },
+    {
+      "fg": "color-warning-text",
+      "bg": "color-warning-muted",
+      "theme": "light",
+      "ratio": 4.5097,
+      "passes_aa": true,
+      "intent": "Warning tone text (Badge/Toast)."
+    },
+    {
+      "fg": "color-warning-text",
+      "bg": "color-warning-muted",
+      "theme": "dark",
+      "ratio": 6.2918,
+      "passes_aa": true,
+      "intent": "Warning tone text (Badge/Toast)."
+    },
+    {
+      "fg": "color-warning-text",
+      "bg": "color-warning-muted",
+      "theme": "sunset",
+      "ratio": 8.1474,
+      "passes_aa": true,
+      "intent": "Warning tone text (Badge/Toast)."
+    },
+    {
+      "fg": "color-warning-text",
+      "bg": "color-surface-default",
+      "theme": "light",
+      "ratio": 5.0216,
+      "passes_aa": true,
+      "intent": "Warning message on a card surface."
+    },
+    {
+      "fg": "color-warning-text",
+      "bg": "color-surface-default",
+      "theme": "dark",
+      "ratio": 12.3811,
+      "passes_aa": true,
+      "intent": "Warning message on a card surface."
+    },
+    {
+      "fg": "color-warning-text",
+      "bg": "color-surface-default",
+      "theme": "sunset",
+      "ratio": 8.5448,
+      "passes_aa": true,
+      "intent": "Warning message on a card surface."
+    },
+    {
+      "fg": "color-warning-text",
+      "bg": "color-surface-muted",
+      "theme": "light",
+      "ratio": 4.7995,
+      "passes_aa": true,
+      "intent": "Warning message on a muted surface."
+    },
+    {
+      "fg": "color-warning-text",
+      "bg": "color-surface-muted",
+      "theme": "dark",
+      "ratio": 10.1453,
+      "passes_aa": true,
+      "intent": "Warning message on a muted surface."
+    },
+    {
+      "fg": "color-warning-text",
+      "bg": "color-surface-muted",
+      "theme": "sunset",
+      "ratio": 7.9173,
+      "passes_aa": true,
+      "intent": "Warning message on a muted surface."
+    },
+    {
+      "fg": "color-warning-text",
+      "bg": "color-surface-raised",
+      "theme": "light",
+      "ratio": 4.5838,
+      "passes_aa": true,
+      "intent": "Warning message on a raised surface."
+    },
+    {
+      "fg": "color-warning-text",
+      "bg": "color-surface-raised",
+      "theme": "dark",
+      "ratio": 7.1812,
+      "passes_aa": true,
+      "intent": "Warning message on a raised surface."
+    },
+    {
+      "fg": "color-warning-text",
+      "bg": "color-surface-raised",
+      "theme": "sunset",
+      "ratio": 6.7026,
+      "passes_aa": true,
+      "intent": "Warning message on a raised surface."
+    },
+    {
+      "fg": "color-danger-text",
+      "bg": "color-danger-muted",
+      "theme": "light",
+      "ratio": 5.2352,
+      "passes_aa": true,
+      "intent": "Danger tone text (Badge/Toast)."
+    },
+    {
+      "fg": "color-danger-text",
+      "bg": "color-danger-muted",
+      "theme": "dark",
+      "ratio": 5.0592,
+      "passes_aa": true,
+      "intent": "Danger tone text (Badge/Toast)."
+    },
+    {
+      "fg": "color-danger-text",
+      "bg": "color-danger-muted",
+      "theme": "sunset",
+      "ratio": 5.2352,
+      "passes_aa": true,
+      "intent": "Danger tone text (Badge/Toast)."
+    },
+    {
+      "fg": "color-danger-text",
+      "bg": "color-surface-default",
+      "theme": "light",
+      "ratio": 6.2852,
+      "passes_aa": true,
+      "intent": "Danger message on a card surface."
+    },
+    {
+      "fg": "color-danger-text",
+      "bg": "color-surface-default",
+      "theme": "dark",
+      "ratio": 9.4412,
+      "passes_aa": true,
+      "intent": "Danger message on a card surface."
+    },
+    {
+      "fg": "color-danger-text",
+      "bg": "color-surface-default",
+      "theme": "sunset",
+      "ratio": 5.9198,
+      "passes_aa": true,
+      "intent": "Danger message on a card surface."
+    },
+    {
+      "fg": "color-danger-text",
+      "bg": "color-surface-muted",
+      "theme": "light",
+      "ratio": 6.0072,
+      "passes_aa": true,
+      "intent": "Danger message on a muted surface."
+    },
+    {
+      "fg": "color-danger-text",
+      "bg": "color-surface-muted",
+      "theme": "dark",
+      "ratio": 7.7363,
+      "passes_aa": true,
+      "intent": "Danger message on a muted surface."
+    },
+    {
+      "fg": "color-danger-text",
+      "bg": "color-surface-muted",
+      "theme": "sunset",
+      "ratio": 5.485,
+      "passes_aa": true,
+      "intent": "Danger message on a muted surface."
+    },
+    {
+      "fg": "color-danger-text",
+      "bg": "color-surface-raised",
+      "theme": "light",
+      "ratio": 5.7372,
+      "passes_aa": true,
+      "intent": "Danger message on a raised surface."
+    },
+    {
+      "fg": "color-danger-text",
+      "bg": "color-surface-raised",
+      "theme": "dark",
+      "ratio": 5.4761,
+      "passes_aa": true,
+      "intent": "Danger message on a raised surface."
+    },
+    {
+      "fg": "color-danger-text",
+      "bg": "color-surface-raised",
+      "theme": "sunset",
+      "ratio": 4.6435,
+      "passes_aa": true,
+      "intent": "Danger message on a raised surface."
+    },
+    {
+      "fg": "color-info-text",
+      "bg": "color-info-muted",
+      "theme": "light",
+      "ratio": 6.5911,
+      "passes_aa": true,
+      "intent": "Info tone text (Badge/Toast)."
+    },
+    {
+      "fg": "color-info-text",
+      "bg": "color-info-muted",
+      "theme": "dark",
+      "ratio": 5.6728,
+      "passes_aa": true,
+      "intent": "Info tone text (Badge/Toast)."
+    },
+    {
+      "fg": "color-info-text",
+      "bg": "color-info-muted",
+      "theme": "sunset",
+      "ratio": 6.5911,
+      "passes_aa": true,
+      "intent": "Info tone text (Badge/Toast)."
+    },
+    {
+      "fg": "color-info-text",
+      "bg": "color-surface-default",
+      "theme": "light",
+      "ratio": 7.563,
+      "passes_aa": true,
+      "intent": "Info message on a card surface."
+    },
+    {
+      "fg": "color-info-text",
+      "bg": "color-surface-default",
+      "theme": "dark",
+      "ratio": 10.7076,
+      "passes_aa": true,
+      "intent": "Info message on a card surface."
+    },
+    {
+      "fg": "color-info-text",
+      "bg": "color-surface-default",
+      "theme": "sunset",
+      "ratio": 7.1233,
+      "passes_aa": true,
+      "intent": "Info message on a card surface."
+    },
+    {
+      "fg": "color-info-text",
+      "bg": "color-surface-muted",
+      "theme": "light",
+      "ratio": 7.2285,
+      "passes_aa": true,
+      "intent": "Info message on a muted surface."
+    },
+    {
+      "fg": "color-info-text",
+      "bg": "color-surface-muted",
+      "theme": "dark",
+      "ratio": 8.774,
+      "passes_aa": true,
+      "intent": "Info message on a muted surface."
+    },
+    {
+      "fg": "color-info-text",
+      "bg": "color-surface-muted",
+      "theme": "sunset",
+      "ratio": 6.6002,
+      "passes_aa": true,
+      "intent": "Info message on a muted surface."
+    },
+    {
+      "fg": "color-info-text",
+      "bg": "color-surface-raised",
+      "theme": "light",
+      "ratio": 6.9036,
+      "passes_aa": true,
+      "intent": "Info message on a raised surface."
+    },
+    {
+      "fg": "color-info-text",
+      "bg": "color-surface-raised",
+      "theme": "dark",
+      "ratio": 6.2106,
+      "passes_aa": true,
+      "intent": "Info message on a raised surface."
+    },
+    {
+      "fg": "color-info-text",
+      "bg": "color-surface-raised",
+      "theme": "sunset",
+      "ratio": 5.5875,
+      "passes_aa": true,
+      "intent": "Info message on a raised surface."
+    }
+  ]
+}

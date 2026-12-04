@@ -1,7 +1,6 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import axe from "axe-core";
 import { Badge } from "@/components/ui/Badge";
 import { Button } from "@/components/ui/Button";
 import { Card } from "@/components/ui/Card";
@@ -41,6 +40,16 @@ type ScanState = {
   violations: string[];
 };
 
+/**
+ * axe-core is loaded on demand, only when a scan actually runs.
+ * A static import would put its ~660 KB bundle into the route's
+ * JavaScript, and Next prefetches linked routes — so every page
+ * would download and parse axe-core without ever using it.
+ */
+async function loadAxe() {
+  return (await import("axe-core")).default;
+}
+
 const INITIAL = Object.fromEntries(
   COMPONENTS.map((name) => [name, { status: "pending", violations: [] } as ScanState]),
 ) as Record<ComponentName, ScanState>;
@@ -78,6 +87,7 @@ export function AxeReport() {
     if (!el) return;
     setResults((current) => ({ ...current, [name]: { status: "running", violations: [] } }));
     try {
+      const axe = await loadAxe();
       // A scan must never hang the report: time out loudly instead.
       const timeout = new Promise<never>((_, reject) =>
         window.setTimeout(() => reject(new Error("axe scan timed out")), 15_000),

@@ -40,3 +40,16 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# polyglot (Phase 5)
+cli/target/
+server/prism-server
+cpp/build/
+cpp/prism-contrast
+c/build/
+c/prism-guard
+zig/zig-out/
+zig/.zig-cache/
+scripts/__pycache__/
+scripts/.pytest_cache/
+db/*.db
